@@ -12,18 +12,13 @@ const API_URL =
 
 export default function ReplayPage() {
   const router = useRouter();
-
   const [currentStep, setCurrentStep] = useState(1);
-  const [arisOn, setArisOn] = useState(true);
-
+  const [softwareOn, setSoftwareOn] = useState(true);
   const [seasons, setSeasons] = useState([]);
   const [selectedSeason, setSelectedSeason] = useState(null);
-
   const [races, setRaces] = useState([]);
   const [selectedRace, setSelectedRace] = useState(null);
-
   const [selectedDriver, setSelectedDriver] = useState(null);
-
   const [loadingSeasons, setLoadingSeasons] = useState(true);
   const [loadingRaces, setLoadingRaces] = useState(false);
   const [error, setError] = useState("");
@@ -192,31 +187,32 @@ export default function ReplayPage() {
           </div>
 
           {/* ARIS TOGGLE */}
-          <div className="flex bg-[#111] border border-[#2a2a2a] rounded-md p-1 w-max mb-16">
+          
+{/* SOFTWARE TOGGLE */}
+<div className="flex bg-[#111] border border-[#2a2a2a] rounded-md p-1 w-max mb-16">
+  <button
+    onClick={() => setSoftwareOn(false)}
+    className={`px-6 py-2 text-xs font-bold tracking-widest transition-colors rounded-sm ${
+      !softwareOn
+        ? "bg-[#e10600] text-white"
+        : "text-gray-500 hover:text-gray-300"
+    }`}
+  >
+    OFF
+  </button>
 
-            <button
-              onClick={() => setArisOn(false)}
-              className={`px-6 py-2 text-xs font-bold tracking-widest transition-colors rounded-sm ${
-                !arisOn
-                  ? "bg-[#e10600] text-white"
-                  : "text-gray-500 hover:text-gray-300"
-              }`}
-            >
-              OFF
-            </button>
+  <button
+    onClick={() => setSoftwareOn(true)}
+    className={`px-6 py-2 text-xs font-bold tracking-widest transition-colors rounded-sm ${
+      softwareOn
+        ? "bg-[#e10600] text-white"
+        : "text-gray-500 hover:text-gray-300"
+    }`}
+  >
+    ON
+  </button>
+</div>
 
-            <button
-              onClick={() => setArisOn(true)}
-              className={`px-6 py-2 text-xs font-bold tracking-widest transition-colors rounded-sm ${
-                arisOn
-                  ? "bg-[#e10600] text-white"
-                  : "text-gray-500 hover:text-gray-300"
-              }`}
-            >
-              ON
-            </button>
-
-          </div>
 
           {/* SEASON SELECTOR */}
           <div className="flex justify-between items-end mb-6">
@@ -375,7 +371,7 @@ export default function ReplayPage() {
         onBack={() => setCurrentStep(2)}
         onStart={(selectedStrategy) => {
           router.push(
-            `/race?year=${selectedRace.year}&race=${encodeURIComponent(selectedRace.name)}&round=${selectedRace.round_number}&driver=${selectedDriver}&strategy=${encodeURIComponent(selectedStrategy)}&aris=${arisOn ? "on" : "off"}`
+            `/race?year=${selectedRace.year}&race=${encodeURIComponent(selectedRace.name)}&round=${selectedRace.round_number}&driver=${selectedDriver}&strategy=${encodeURIComponent(selectedStrategy)}&software=${softwareOn ? "on" : "off"}`
           );
         }}
       />

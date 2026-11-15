@@ -210,10 +210,36 @@
 // }
 
 
-// import DashboardGrid from "./components/DashboardGrid";
 
-import DashboardGrid from "./dashboard_grid";
+"use client";
+
+import { Suspense } from "react";
+import { useSearchParams } from "next/navigation";
+import SoftwareConsole from "../component/software_console";
+
+function RaceConsole() {
+  const searchParams = useSearchParams();
+
+  const raceDetails = {
+    year: searchParams.get("year"),
+    race: searchParams.get("race"),
+    round: searchParams.get("round"),
+    driver: searchParams.get("driver"),
+    strategy: searchParams.get("strategy"),
+    software: searchParams.get("software") === "on",
+  };
+
+  return (
+    <div className="h-screen w-full bg-[#080808]">
+      <SoftwareConsole raceDetails={raceDetails} />
+    </div>
+  );
+}
 
 export default function RacePage() {
-  return <DashboardGrid />;
+  return (
+    <Suspense fallback={<div className="h-screen bg-[#080808]" />}>
+      <RaceConsole />
+    </Suspense>
+  );
 }
