@@ -1,7 +1,7 @@
 
-"use client";
 
-import SoftwareHeader from "./software_header";
+
+"use client";
 import { useMemo } from "react";
 import { Layout, Model } from "flexlayout-react";
 import "flexlayout-react/style/dark.css";   
