@@ -8,6 +8,7 @@ import {
   Play,
   RotateCcw,
   Plus,
+  ChevronDown,
 } from "lucide-react";
 
 const NAV_LINKS = [
@@ -17,9 +18,22 @@ const NAV_LINKS = [
   { label: "STANDINGS", href: "/standings" },
 ];
 
+const PANELS = [
+  { id: "track", name: "Track Map", description: "Circuit map and live car positions" },
+  { id: "timing", name: "Timing Tower", description: "Driver positions, gaps and lap times" },
+  { id: "comms", name: "Software Comms", description: "Race intelligence and strategy communication" },
+  { id: "laps", name: "Lap Times", description: "Lap-by-lap performance analysis" },
+  { id: "undercut", name: "Undercut Window", description: "Potential undercut opportunities" },
+  { id: "tyre", name: "Tyre Degradation", description: "Tyre performance and degradation" },
+  { id: "gap", name: "Gap Chart", description: "Gap to cars ahead and behind" },
+];
+
 export default function SoftwareHeader() {
   const pathname = usePathname();
   const isDashboard = pathname === "/race";
+
+  const [raceStarted, setRaceStarted] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   const [raceDetails, setRaceDetails] = useState({
     race: "RACE SESSION",
@@ -39,9 +53,23 @@ export default function SoftwareHeader() {
     });
   }, [isDashboard]);
 
+  const handleReset = () => {
+    window.dispatchEvent(new Event("software:reset-layout"));
+    setMenuOpen(false);
+  };
+
+  const handleAddPanel = (panel) => {
+    window.dispatchEvent(
+      new CustomEvent("software:add-panel", {
+        detail: panel,
+      })
+    );
+
+    setMenuOpen(false);
+  };
+
   return (
     <header className="relative z-50 flex min-h-12 w-full items-center gap-5 border-b border-[#292929] bg-[#111] px-4">
-
       <Link href="/" className="text-lg font-black tracking-wider text-white">
         SOFTWARE
       </Link>
@@ -68,7 +96,6 @@ export default function SoftwareHeader() {
 
       {isDashboard && (
         <div className="ml-auto flex items-center gap-2">
-
           <span className="text-[10px] font-semibold text-white">
             {raceDetails.race} · {raceDetails.year}
           </span>
@@ -81,22 +108,68 @@ export default function SoftwareHeader() {
             LAP -- / --
           </span>
 
-          <button className="flex items-center gap-1 bg-red-600 px-3 py-1.5 text-[10px] font-bold text-white">
-            <Play size={11} /> START RACE
+          <button
+            type="button"
+            onClick={() => setRaceStarted((started) => !started)}
+            className={`flex items-center gap-1 px-3 py-1.5 text-[10px] font-bold text-white ${
+              raceStarted ? "bg-green-700" : "bg-red-600"
+            }`}
+          >
+            <Play size={11} />
+            {raceStarted ? "RACE STARTED" : "START RACE"}
           </button>
 
-          <button className="border border-[#333] px-3 py-1.5 text-[10px] text-gray-300">
+          <button
+            type="button"
+            className="border border-[#333] px-3 py-1.5 text-[10px] text-gray-300"
+          >
             SOFTWARE: OFF
           </button>
 
-          <button className="border border-[#333] p-1.5 text-gray-400">
+          <button
+            type="button"
+            onClick={handleReset}
+            title="Reset dashboard layout"
+            className="border border-[#333] p-1.5 text-gray-400 hover:border-gray-500 hover:text-white"
+          >
             <RotateCcw size={13} />
           </button>
 
-          <button className="flex items-center gap-1 border border-[#333] px-3 py-1.5 text-[10px] text-gray-300">
-            <Plus size={12} /> ADD
-          </button>
+          <div className="relative">
+            <button
+              type="button"
+              onClick={() => setMenuOpen((open) => !open)}
+              className="flex items-center gap-1 border border-[#333] px-3 py-1.5 text-[10px] text-gray-300 hover:border-gray-500 hover:text-white"
+            >
+              <Plus size={12} />
+              ADD
+              <ChevronDown size={11} />
+            </button>
 
+            {menuOpen && (
+              <div className="absolute right-0 top-full z-[100] mt-2 max-h-[70vh] w-72 overflow-y-auto border border-[#333] bg-[#111] p-2 shadow-xl">
+                <div className="px-2 py-2 text-[9px] font-bold tracking-widest text-gray-500">
+                  AVAILABLE PANELS
+                </div>
+
+                {PANELS.map((panel) => (
+                  <button
+                    type="button"
+                    key={panel.id}
+                    onClick={() => handleAddPanel(panel)}
+                    className="block w-full border-b border-[#222] px-2 py-3 text-left hover:bg-[#202020]"
+                  >
+                    <div className="text-xs font-semibold text-gray-200">
+                      {panel.name}
+                    </div>
+                    <div className="mt-1 text-[10px] text-gray-500">
+                      {panel.description}
+                    </div>
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
         </div>
       )}
     </header>

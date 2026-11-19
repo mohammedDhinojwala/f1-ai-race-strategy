@@ -1,3 +1,4 @@
+
 "use client";
 
 const panels = {
@@ -10,7 +11,7 @@ const panels = {
     description: "Driver positions, gaps and lap times",
   },
   comms: {
-    title: "ARIS COMMS",
+    title: "SOFTWARE COMMS",
     description: "Race intelligence and strategy communication",
   },
   laps: {
@@ -37,16 +38,16 @@ export default function PanelContent({ panelId }) {
   if (!panel) return null;
 
   return (
-    <div className="h-full w-full bg-[#0b0b0b] p-4">
-      <div className="text-[10px] font-mono tracking-[0.2em] text-gray-600 mb-3">
-        ARIS // {panel.title}
+    <div className="h-full w-full overflow-auto bg-[#0b0b0b] p-4">
+      <div className="mb-3 font-mono text-[10px] tracking-[0.2em] text-gray-600">
+        SOFTWARE // {panel.title}
       </div>
 
-      <div className="text-sm text-gray-300 font-semibold">
+      <div className="text-sm font-semibold text-gray-300">
         {panel.title}
       </div>
 
-      <p className="text-xs text-gray-600 mt-2">
+      <p className="mt-2 text-xs text-gray-600">
         {panel.description}
       </p>
     </div>
