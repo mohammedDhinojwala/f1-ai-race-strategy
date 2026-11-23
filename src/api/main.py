@@ -6,15 +6,17 @@ import pandas as pd
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from fastapi.middleware.cors import CORSMiddleware
-
+from circuit_service import get_circuit_map
 from simulator_service import run_simulation
+# from historical_service import get_historical_race_summary
+from circuit_service import get_circuit_map # we  getting the data from the circuit service so we can make changes on the track map
 
 
 # ==========================================
 # APP SETUP
 # ==========================================
 
-app = FastAPI(title="ARIS - F1 Strategy API")
+app = FastAPI(title="ARIS - F1 Strategy API") 
 
 app.add_middleware(
     CORSMiddleware,
@@ -134,6 +136,30 @@ def health_check():
         "status": "ARIS Backend API is Live!",
         "calendar_rows": len(CALENDAR)
     }
+
+
+# # ==========================================
+# # HISTORICAL RACE DATA (PHASE 2)
+# # ==========================================
+
+# @app.get("/api/historical-race/{year}/{round_number}")
+# def historical_race_summary(year: int, round_number: int):
+#     """Load basic historical race data from FastF1 (no telemetry yet)."""
+#     if year < 2018 or year > pd.Timestamp.now().year:
+#         raise HTTPException(status_code=400, detail="Unsupported season year.")
+
+#     matching = CALENDAR[
+#         (CALENDAR["Year"] == year)
+#         & (CALENDAR["RoundNumber"] == round_number)
+#         & session_is(CALENDAR["Session"], ["Race"])
+#     ]
+#     if matching.empty:
+#         raise HTTPException(status_code=404, detail="Race not found in the season calendar.")
+
+#     try:
+#         return get_historical_race_summary(year, round_number)
+#     except Exception as exc:
+#         raise HTTPException(status_code=502, detail=f"Historical race data could not be loaded: {exc}") from exc
 
 
 # ==========================================
@@ -454,3 +480,21 @@ def get_replay_races(year: int = Query(...)):
         "total": len(formatted_races),
         "races": formatted_races
     }
+
+
+# ==========================================
+# CIRCUITS API END POINTS . ( FOR TRACK MAP )
+# ==========================================
+
+@app.get("/api/circuit/{year}/{round_number}/map")
+def circuit_map(year: int, round_number: int):
+    try:
+        return get_circuit_map(year, round_number)
+
+    except Exception as e:
+        raise HTTPException(
+            status_code=500,
+            detail=f"Could not load circuit map: {str(e)}"
+        )
+
+
