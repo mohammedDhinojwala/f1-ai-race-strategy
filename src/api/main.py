@@ -10,6 +10,8 @@ from circuit_service import get_circuit_map
 from simulator_service import run_simulation
 # from historical_service import get_historical_race_summary
 from circuit_service import get_circuit_map # we  getting the data from the circuit service so we can make changes on the track map
+from openf1_service import get_race_data
+import requests
 
 
 # ==========================================
@@ -498,3 +500,23 @@ def circuit_map(year: int, round_number: int):
         )
 
 
+# ==========================================
+# OPENF1 HISTORICAL RACE DATA
+# ==========================================
+
+@app.get("/api/replay/session/{session_key}")
+def replay_session_data(session_key: int):
+
+    try:
+        return get_race_data(session_key)
+
+    except requests.RequestException as exc:
+        raise HTTPException(
+            status_code=502,
+            detail=f"OpenF1 request failed: {str(exc)}"
+        )
+    except Exception as exc:
+        raise HTTPException(
+            status_code=500,
+            detail=f"Could not load replay data: {str(exc)}"
+        )

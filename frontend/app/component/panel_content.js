@@ -1,10 +1,12 @@
 
 "use client";
 
+import TrackMapPanel from "./track_map_panel";
+
 const panels = {
   track: {
     title: "TRACK MAP",
-    description: "Circuit map and live car positions",
+    description: "Circuit map and car positions",
   },
   timing: {
     title: "TIMING TOWER",
@@ -38,18 +40,27 @@ export default function PanelContent({ panelId }) {
   if (!panel) return null;
 
   return (
-    <div className="h-full w-full overflow-auto bg-[#0b0b0b] p-4">
+    <div className="flex h-full w-full flex-col overflow-hidden bg-[#0b0b0b] p-4">
       <div className="mb-3 font-mono text-[10px] tracking-[0.2em] text-gray-600">
         SOFTWARE // {panel.title}
       </div>
 
-      <div className="text-sm font-semibold text-gray-300">
-        {panel.title}
-      </div>
+      {panelId === "track" ? (
+        <div className="min-h-0 flex-1">
+          <TrackMapPanel />
+        </div>
+      ) : (
+        <>
+          <div className="text-sm font-semibold text-gray-300">
+            {panel.title}
+          </div>
 
-      <p className="mt-2 text-xs text-gray-600">
-        {panel.description}
-      </p>
+          <p className="mt-2 text-xs text-gray-600">
+            {panel.description}
+          </p>
+        </>
+      )}
     </div>
   );
 }
+
