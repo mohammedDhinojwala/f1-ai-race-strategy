@@ -1,0 +1,176 @@
+
+/* ================================================
+   DASHBOARD ROOT
+================================================ */
+
+.software-console {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: #080808;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* Apply box sizing without changing FlexLayout positioning */
+.software-console,
+.software-console * ,
+.software-console *::before,
+.software-console *::after {
+  box-sizing: border-box;
+}
+
+/* ================================================
+   FLEXLAYOUT ROOT
+   Let FlexLayout calculate panel dimensions.
+================================================ */
+
+.software-console .flexlayout__layout {
+  background: #080808 !important;
+  font-family: Arial, sans-serif;
+}
+
+/* ================================================
+   TABSET CONTAINERS
+================================================ */
+
+.software-console .flexlayout__tabset_container {
+  min-width: 0 !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+}
+
+.software-console .flexlayout__tabset {
+  min-width: 0 !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+  background: #080808 !important;
+  border: 1px solid #202020 !important;
+}
+
+/* ================================================
+   TAB CONTENT AREA
+================================================ */
+
+.software-console .flexlayout__tabset_content {
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+  background: #080808 !important;
+}
+
+/*
+  IMPORTANT:
+  Do not set height, width, top, bottom,
+  position or display on .flexlayout__tab.
+  FlexLayout manages these itself.
+*/
+
+.software-console .flexlayout__tab {
+  min-width: 0 !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+  background: #080808 !important;
+}
+
+/* ================================================
+   TAB HEADERS
+================================================ */
+
+.software-console .flexlayout__tabset_tabbar_outer {
+  flex-shrink: 0 !important;
+  min-height: 28px !important;
+  background: #111 !important;
+}
+
+.software-console .flexlayout__tab_button {
+  min-height: 28px !important;
+  padding: 0 9px !important;
+  color: #999 !important;
+  background: #111 !important;
+  border-right: 1px solid #252525 !important;
+  font-size: 10px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.025em !important;
+}
+
+.software-console .flexlayout__tab_button--selected {
+  color: #fff !important;
+  background: #202020 !important;
+  border-top: 2px solid #ed0038 !important;
+}
+
+.software-console .flexlayout__tab_button:hover {
+  color: #fff !important;
+  background: #1b1b1b !important;
+}
+
+.software-console .flexlayout__tab_button_content {
+  font-size: 10px !important;
+}
+
+/* ================================================
+   PANEL CONTENT
+================================================ */
+
+.software-console .dashboard-panel {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: #080808;
+}
+
+.software-console .dashboard-panel-body {
+  flex: 1 1 0;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: #080808;
+}
+
+/* ================================================
+   SPLITTERS
+================================================ */
+
+.software-console .flexlayout__splitter {
+  background: #171717 !important;
+}
+
+.software-console .flexlayout__splitter:hover {
+  background: #ed0038 !important;
+}
+
+/* ================================================
+   SCROLLBAR STYLING
+   Hide dashboard-level scrollbars.
+================================================ */
+
+.software-console {
+  scrollbar-width: none;
+}
+
+.software-console::-webkit-scrollbar {
+  display: none;
+}
+
+/* ================================================
+   SMALL SCREENS
+================================================ */
+
+@media (max-width: 1100px) {
+  .software-console .flexlayout__tab_button {
+    padding: 0 5px !important;
+    font-size: 9px !important;
+  }
+}

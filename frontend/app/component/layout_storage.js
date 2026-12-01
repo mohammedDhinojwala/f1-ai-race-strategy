@@ -1,8 +1,7 @@
 
 const STORAGE_KEY = "software-dashboard-layout";
-const LAYOUT_VERSION = 1;
+const LAYOUT_VERSION = 2;
 
-// Save the current FlexLayout model
 export function saveLayout(model) {
   try {
     if (!model) return false;
@@ -25,7 +24,6 @@ export function saveLayout(model) {
   }
 }
 
-// Retrieve the previously saved layout
 export function loadLayout() {
   try {
     const savedData = localStorage.getItem(STORAGE_KEY);
@@ -34,31 +32,31 @@ export function loadLayout() {
 
     const parsedData = JSON.parse(savedData);
 
-    // Check storage version
     if (parsedData.version !== LAYOUT_VERSION) {
-      console.warn("Saved layout version is outdated.");
+      console.log("Old dashboard layout discarded.");
+      localStorage.removeItem(STORAGE_KEY);
       return null;
     }
 
-    // Basic structure validation
     if (
       !parsedData.layout ||
       typeof parsedData.layout !== "object" ||
       !parsedData.layout.global ||
       !parsedData.layout.layout
     ) {
-      console.warn("Saved layout structure is invalid.");
+      console.warn("Saved dashboard layout is invalid.");
+      localStorage.removeItem(STORAGE_KEY);
       return null;
     }
 
     return parsedData.layout;
   } catch (error) {
     console.error("Failed to load dashboard layout:", error);
+    localStorage.removeItem(STORAGE_KEY);
     return null;
   }
 }
 
-// Remove the saved layout
 export function clearLayout() {
   try {
     localStorage.removeItem(STORAGE_KEY);

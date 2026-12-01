@@ -3,64 +3,73 @@
 
 import TrackMapPanel from "./track_map_panel";
 
-const panels = {
-  track: {
-    title: "TRACK MAP",
-    description: "Circuit map and car positions",
-  },
-  timing: {
-    title: "TIMING TOWER",
-    description: "Driver positions, gaps and lap times",
-  },
-  comms: {
-    title: "SOFTWARE COMMS",
-    description: "Race intelligence and strategy communication",
-  },
-  laps: {
-    title: "LAP TIMES",
-    description: "Lap-by-lap performance analysis",
-  },
-  undercut: {
-    title: "UNDERCUT WINDOW",
-    description: "Potential undercut opportunities",
-  },
-  tyre: {
-    title: "TYRE DEGRADATION",
-    description: "Tyre performance and degradation",
-  },
-  gap: {
-    title: "GAP CHART",
-    description: "Gap to cars ahead and behind",
-  },
+import TimingTowerPanel from "../features/timing_tower/timing_tower_panel";
+import LapTimesPanel from "../features/lap_times/lap_times_panel";
+import GapChartPanel from "../features/gap_chart/gap_chart_panel";
+import SectorTimesPanel from "../features/sector_times/sector_times_panel";
+import TyreDegradationPanel from "../features/tyre_degradation/tyre_degradation_panel";
+import StintSummaryPanel from "../features/stint_summary/stinit_summary_panel";
+import TyreStrategyPanel from "../features/tyre_strategy/tyre_strategy";
+import WeatherPanel from "../features/weather/weather_panel";
+import DirtyAirPanel from "../features/dirty_air/dirty_air_panel";
+import UndercutWindowPanel from "../features/undercut/undercut_window_panel";
+
+const PANEL_COMPONENTS = {
+  track: TrackMapPanel,
+  timing: TimingTowerPanel,
+  laps: LapTimesPanel,
+  sectors: SectorTimesPanel,
+  gap: GapChartPanel,
+  tyre: TyreDegradationPanel,
+  stint: StintSummaryPanel,
+  tyre_strategy: TyreStrategyPanel,
+  weather: WeatherPanel,
+  dirty_air: DirtyAirPanel,
+  undercut: UndercutWindowPanel,
+};
+
+const PANEL_INFO = {
+  track: "Track Map",
+  timing: "Timing Tower",
+  laps: "Lap Times",
+  sectors: "Sector Times",
+  gap: "Gap Chart",
+  tyre: "Tyre Degradation",
+  stint: "Stint Summary",
+  tyre_strategy: "Tyre Strategy",
+  weather: "Weather Forecast",
+  dirty_air: "Dirty Air",
+  undercut: "Undercut Window",
+  comms: "Software Comms",
 };
 
 export default function PanelContent({ panelId }) {
-  const panel = panels[panelId];
-
-  if (!panel) return null;
+  const PanelComponent = PANEL_COMPONENTS[panelId];
 
   return (
-    <div className="flex h-full w-full flex-col overflow-hidden bg-[#0b0b0b] p-4">
-      <div className="mb-3 font-mono text-[10px] tracking-[0.2em] text-gray-600">
-        SOFTWARE // {panel.title}
-      </div>
-
-      {panelId === "track" ? (
-        <div className="min-h-0 flex-1">
-          <TrackMapPanel />
+    <section
+      className={`dashboard-panel dashboard-panel-${panelId} h-full min-h-0 min-w-0 w-full overflow-hidden bg-[#080808]`}
+      data-panel={panelId}
+    >
+      {PanelComponent ? (
+        <div className="dashboard-panel-body h-full min-h-0 min-w-0 w-full overflow-hidden">
+          <PanelComponent />
         </div>
-      ) : (
-        <>
-          <div className="text-sm font-semibold text-gray-300">
-            {panel.title}
+      ) : panelId === "comms" ? (
+        <div className="flex h-full min-h-0 flex-col overflow-hidden px-3 py-2">
+          <div className="mb-2 shrink-0 text-[10px] font-semibold tracking-wider text-gray-400">
+            SOFTWARE COMMS
           </div>
 
-          <p className="mt-2 text-xs text-gray-600">
-            {panel.description}
-          </p>
-        </>
+          <div className="min-h-0 flex-1 overflow-auto text-[11px] text-gray-500">
+            Race intelligence and strategy communication
+          </div>
+        </div>
+      ) : (
+        <div className="flex h-full items-center justify-center font-mono text-[10px] text-gray-600">
+          PANEL NOT AVAILABLE
+        </div>
       )}
-    </div>
+    </section>
   );
 }
-

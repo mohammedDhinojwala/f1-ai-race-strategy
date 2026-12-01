@@ -6,11 +6,16 @@ import pandas as pd
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from fastapi.middleware.cors import CORSMiddleware
-from circuit_service import get_circuit_map
+# from circuit_service import get_circuit_map
 from simulator_service import run_simulation
 # from historical_service import get_historical_race_summary
-from circuit_service import get_circuit_map # we  getting the data from the circuit service so we can make changes on the track map
-from openf1_service import get_race_data
+from circuit_service import (
+    get_circuit_map,
+    get_circuit_replay,
+    get_race_data as get_fastf1_race_data,
+)
+
+from openf1_service import get_race_data as get_openf1_race_data
 import requests
 
 
@@ -499,6 +504,16 @@ def circuit_map(year: int, round_number: int):
             detail=f"Could not load circuit map: {str(e)}"
         )
 
+@app.get("/api/circuit/{year}/{round_number}/replay")
+def circuit_replay(year: int, round_number: int):
+    try:
+        return get_circuit_replay(year, round_number)
+    except Exception as e:
+        raise HTTPException(
+            status_code=500,
+            detail=f"Could not load race replay: {str(e)}"
+        )
+
 
 # ==========================================
 # OPENF1 HISTORICAL RACE DATA
@@ -506,17 +521,39 @@ def circuit_map(year: int, round_number: int):
 
 @app.get("/api/replay/session/{session_key}")
 def replay_session_data(session_key: int):
-
     try:
-        return get_race_data(session_key)
+        return get_openf1_race_data(session_key)
 
     except requests.RequestException as exc:
         raise HTTPException(
             status_code=502,
             detail=f"OpenF1 request failed: {str(exc)}"
         )
+
     except Exception as exc:
         raise HTTPException(
             status_code=500,
             detail=f"Could not load replay data: {str(exc)}"
         )
+
+
+# ==========================================
+# CENTRAL RACE DATA ENDPOINT
+# ==========================================
+
+@app.get("/api/race-data/{year}/{round_number}")
+def race_data(year: int, round_number: int):
+    if year < 2018 or round_number < 1:
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid race selection."
+        )
+
+    try:
+        return get_fastf1_race_data(year, round_number)
+
+    except Exception as exc:
+        raise HTTPException(
+            status_code=500,
+            detail=f"Could not load race data: {str(exc)}"
+        ) from exc

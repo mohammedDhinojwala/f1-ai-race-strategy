@@ -19,13 +19,66 @@ const NAV_LINKS = [
 ];
 
 const PANELS = [
-  { id: "track", name: "Track Map", description: "Circuit map and live car positions" },
-  { id: "timing", name: "Timing Tower", description: "Driver positions, gaps and lap times" },
-  { id: "comms", name: "Software Comms", description: "Race intelligence and strategy communication" },
-  { id: "laps", name: "Lap Times", description: "Lap-by-lap performance analysis" },
-  { id: "undercut", name: "Undercut Window", description: "Potential undercut opportunities" },
-  { id: "tyre", name: "Tyre Degradation", description: "Tyre performance and degradation" },
-  { id: "gap", name: "Gap Chart", description: "Gap to cars ahead and behind" },
+  {
+    id: "track",
+    name: "Track Map",
+    description: "Circuit map and live car positions",
+  },
+  {
+    id: "timing",
+    name: "Timing Tower",
+    description: "Driver positions, gaps and lap times",
+  },
+  {
+    id: "comms",
+    name: "Software Comms",
+    description: "Race intelligence and strategy communication",
+  },
+  {
+    id: "laps",
+    name: "Lap Times",
+    description: "Lap-by-lap performance analysis",
+  },
+  {
+    id: "sectors",
+    name: "Sector Times",
+    description: "Sector-by-sector performance analysis",
+  },
+  {
+    id: "stint",
+    name: "Stint Summary",
+    description: "Driver tyre stint analysis",
+  },
+  {
+    id: "tyre",
+    name: "Tyre Degradation",
+    description: "Tyre performance and degradation",
+  },
+  {
+    id: "tyre_strategy",
+    name: "Tyre Strategy",
+    description: "Race tyre strategy and compound selection",
+  },
+  {
+    id: "gap",
+    name: "Gap Chart",
+    description: "Gap to cars ahead and behind",
+  },
+  {
+    id: "weather",
+    name: "Weather Forecast",
+    description: "Track conditions and weather data",
+  },
+  {
+    id: "dirty_air",
+    name: "Dirty Air",
+    description: "Aerodynamic performance and following distance",
+  },
+  {
+    id: "undercut",
+    name: "Undercut Window",
+    description: "Potential undercut opportunities",
+  },
 ];
 
 export default function SoftwareHeader() {
@@ -70,7 +123,10 @@ export default function SoftwareHeader() {
 
   return (
     <header className="relative z-50 flex min-h-12 w-full items-center gap-5 border-b border-[#292929] bg-[#111] px-4">
-      <Link href="/" className="text-lg font-black tracking-wider text-white">
+      <Link
+        href="/"
+        className="text-lg font-black tracking-wider text-white"
+      >
         SOFTWARE
       </Link>
 
@@ -162,6 +218,7 @@ export default function SoftwareHeader() {
                     <div className="text-xs font-semibold text-gray-200">
                       {panel.name}
                     </div>
+
                     <div className="mt-1 text-[10px] text-gray-500">
                       {panel.description}
                     </div>

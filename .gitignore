@@ -1,0 +1,8 @@
+# FastF1 cache
+.fastf1-cache/
+notebooks/f1_cache/
+notebooks/f1_cache_new/
+
+# Python generated files
+__pycache__/
+*.py[cod]
