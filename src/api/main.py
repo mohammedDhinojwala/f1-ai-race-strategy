@@ -17,13 +17,15 @@ from circuit_service import (
 
 from openf1_service import get_race_data as get_openf1_race_data
 import requests
-
+from software_comms.router import router as software_comms_router
 
 # ==========================================
-# APP SETUP
+# APP SETUPapp.include_router(software_comms_router)
 # ==========================================
 
 app = FastAPI(title="ARIS - F1 Strategy API") 
+
+app.include_router(software_comms_router)
 
 app.add_middleware(
     CORSMiddleware,

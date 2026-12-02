@@ -13,6 +13,7 @@ import TyreStrategyPanel from "../features/tyre_strategy/tyre_strategy";
 import WeatherPanel from "../features/weather/weather_panel";
 import DirtyAirPanel from "../features/dirty_air/dirty_air_panel";
 import UndercutWindowPanel from "../features/undercut/undercut_window_panel";
+import SoftwareCommsPanel from "../features/software_comms/software_comms_panel";
 
 const PANEL_COMPONENTS = {
   track: TrackMapPanel,
@@ -55,16 +56,10 @@ export default function PanelContent({ panelId }) {
         <div className="dashboard-panel-body h-full min-h-0 min-w-0 w-full overflow-hidden">
           <PanelComponent />
         </div>
-      ) : panelId === "comms" ? (
-        <div className="flex h-full min-h-0 flex-col overflow-hidden px-3 py-2">
-          <div className="mb-2 shrink-0 text-[10px] font-semibold tracking-wider text-gray-400">
-            SOFTWARE COMMS
-          </div>
-
-          <div className="min-h-0 flex-1 overflow-auto text-[11px] text-gray-500">
-            Race intelligence and strategy communication
-          </div>
-        </div>
+        ) : panelId === "comms" ? (
+  <div className="dashboard-panel-body h-full min-h-0 min-w-0 w-full overflow-hidden">
+    <SoftwareCommsPanel />
+  </div>
       ) : (
         <div className="flex h-full items-center justify-center font-mono text-[10px] text-gray-600">
           PANEL NOT AVAILABLE
