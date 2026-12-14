@@ -777,3 +777,195 @@ __pycache__/
 # ---
 
 # **End of documentation.**
+
+-----------------------------------------------------
+ALL THE DATA SETS UPTILL NOW
+-----------------------------------------------------
+
+2. Notebook-by-notebook inventory
+Notebook 01 — 01_data_investigation.ipynb
+This is the largest notebook. It contains 592 cells and is where most of the actual data investigation, feature engineering and dataset construction happened.
+
+I found these named dataframes and data tables.
+
+A. Original FastF1 session and lap data
+
+f1_data, f1_data_british, laps, laps_british, ver_laps, soft, hard, ver_pace_data.
+
+The original session objects are not separate saved CSVs. Their lap tables are working dataframes.
+
+B. Stint and position analysis
+
+position_change, stint_summary, stint_lengths, position_events, zhou_position_events, zhou_laps.
+
+C. Driver-position and traffic analysis
+
+zhou_pos, ocon_pos, zhou_valid, ocon_valid, other_valid, comparison, temp, all_distances, all_distances_vs_zhou, nearest_car, traffic_laps, lap_traffic, clean_lap_traffic.
+
+D. Race-condition analysis
+
+yellow_status, yellow_intervals, race_condition_laps.
+
+E. Weather analysis
+
+weather_data, weather_lap, zhou_weather, temp_weather_data, weather_corr.
+
+F. Telemetry and car-performance analysis
+
+car_data, telemetry, all_telemetry, telemetry_by_lap, zhou_telemetry_lap.
+
+G. Pit-stop and strategy analysis
+
+strategy_data, strategy_summary, pit_laps, strategy_table, stint_pace, stint_position, pit_stint_metrics, final_position, strategy_outcomes, strategy_outcome_summary.
+
+H. Lap-time modelling experiments
+
+df, all_laps, all_driver_laps, pace_model_df, model_df, first_laps, all_laps_test.
+
+I. Earlier six-race tyre experiment
+
+race_frames, combined, tyre_model_df.
+
+This was a separate experiment using six 2024 races. It produced a clean-lap dataset for the earlier TyreLapDelta investigation.
+
+J. 2025 tyre master-data pipeline
+
+This is particularly important for our current task.
+
+The notebook builds:
+
+tyre_datasets → tyre_master
+
+Then it constructs:
+
+race_order, development_races, hidden_races, f2_all, train_base, test_base.
+
+It then builds target-related tables:
+
+train_df, test_df, t2_results, pit_durations_clean, pit_loss, t3_curve, t4_thresholds, warmup, compound_pace, t2_extremes, f2.
+
+Further investigation and modelling tables include:
+
+eda_df, testing_t1_df, development_df, hidden_df, results_df, circuit_summary, plot_df, count_df, compound_age, feature_df, gp_events, sprint_events.
+
+K. Later pace and tyre experiments
+
+The notebook also creates:
+
+t2_testing_df, t2_testing, weather_frames, weather_master, merged_t2, Chat_GPT_Feature, missing_report, missing_summary, ordered, target_extremes, target_corr, DeepSeek_df.
+
+The important saved output from this notebook is:
+
+Saved dataset
+ DeepSeek_df_clean.csv
+
+It is exported from DeepSeek_df.
+
+One important distinction: DeepSeek_df_clean.csv currently has the T2_Deg_Target column. That target is the difference between the next lap's and current lap's fuel-corrected time. It is a next-lap pace-change target, not a direct physical tyre-wear measurement.
+Notebook 02 — 02_feature_engineering.ipynb
+Empty notebook
+This notebook has zero cells in the ZIP snapshots I inspected.
+
+It does not currently create a dataset.
+Notebook 03 — 03_simulator_testing.ipynb
+This notebook loads:
+
+DeepSeek_df_clean.csv
+
+It creates a dataframe called DeepSeek_df from that CSV and uses it for simulations.
+
+Other working tables include:
+
+race_state_A, lap_features, all_laps, my_data, rival_data, my_features, rival_features.
+
+These are simulation inputs and temporary scenario tables. I did not find a separate saved training dataset exported by this notebook.
+Notebook 04 — 04_optimization.ipynb
+This notebook also loads:
+
+DeepSeek_df_clean.csv
+
+It uses the same underlying dataset for strategy and optimisation experiments.
+
+Its temporary tables include:
+
+my_data, rival_data, all_laps, my_features, rival_features, race_state.
+
+These are constructed for individual simulations and strategy scenarios. They are not separate persistent model datasets.
+Notebook 05 — 05_race_info.ipynb
+This notebook creates:
+
+calendar_records → season_calendar_df
+
+The actual saved output is:
+
+Saved dataset
+ season_calendar.csv
+
+235 rows × 10 columns
+
+There are two other exports referenced in the notebook:
+- session_results.parquet
+- aris_master.parquet
+However, there is a problem: the code that builds session_results_df is commented out, and I could not find a definition for aris_master_df in the visible notebook cells. Neither Parquet file exists in the ZIP archives I inspected.
+
+The old variable name aris_master_df is just a name inside that notebook; it does not mean your software is named ARIS.
+Notebook 06 — 06_tyre_pipeline_development.ipynb
+I found this notebook separately in your Library. It is not inside the full project ZIP snapshots.
+
+It loads:
+
+DeepSeek_df_clean.csv
+
+It then creates these working tables:
+
+df, ordered, target_check, extreme_rows, extreme_review, model_df, train_df, test_df, results_df, error_report.
+
+It also prepares:
+
+X_train, X_test, y_train, y_test.
+
+The notebook writes four diagnostic CSV files under outputs/:
+1. target_integrity_check.csv
+2. extreme_target_review.csv
+3. baseline_model_metrics.csv
+4. test_prediction_errors.csv
+These are report and audit datasets, not replacements for the master race dataset. I found the notebook code and its execution outputs, but those four CSV files were not included in the uploaded ZIPs.
+
+Important: the notebook did not save a new model. Its recorded result says the tree model failed to beat the mean baseline on unseen races, so it intentionally skipped saving experimental_next_lap_delta_model.joblib.
+
+3. Another important notebook: F1_Tyre_Target_Pipeline.ipynb
+I found this as a separate notebook uploaded to your Library. It is not numbered 06, but it contains a more developed version of the tyre-target pipeline. Some of its code also appears later inside Notebook 01.
+
+It constructs:
+
+tyre_datasets → tyre_master
+
+Then:
+
+race_order → development_races + hidden_races
+
+Then:
+
+f2_all → train_base + test_base
+
+Then:
+
+train_df + test_df
+
+This pipeline experiments with seven different target definitions:
+Target name	Meaning in that notebook
+T1_TyrePerformanceLoss	Estimated tyre-related pace loss relative to a stint reference
+T2_DegradationRate	Estimated lap-time degradation rate across a stint
+T3_RemainingCompetitiveLife	Estimated remaining competitive tyre life, using pit-loss estimates
+T4_CliffProbability	Binary proxy indicating a tyre-performance cliff
+T5_WarmupPerformanceLoss	Estimated performance loss during the first five stint laps
+T6_CompoundPerformanceDelta	Relative pace difference between compounds
+T7_CumulativeStintLoss	Accumulated performance loss through a stint
+
+It also creates supporting columns such as T3_PitLoss, T4_Threshold, and the T2 regression diagnostics.
+
+The pipeline's intended Parquet exports are:
+- tyre_master_2025.parquet
+- tyre_train_20_races.parquet
+- tyre_test_4_races.parquet
+But the save statements are commented out. I did not find these three files in your ZIPs.
