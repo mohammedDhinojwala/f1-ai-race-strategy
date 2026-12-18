@@ -7,6 +7,14 @@ notebooks/f1_cache_new/
 __pycache__/
 *.py[cod]
 
+.env
+.env.*
+!.env.example
+
+
+
+--------------------------------------------------------------------
+
 # # GitHub Push Failure & Repository Cleanup
 # ## F1 AI Race Strategy Project — Complete Technical Documentation
 

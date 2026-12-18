@@ -1,0 +1,979 @@
+Year,Round,Event,Country,Session Name,Session ID,Session Date
+2018,1,Australian Grand Prix,Australia,Practice 1,FP1,2018-03-23 12:00:00+11:00
+2018,1,Australian Grand Prix,Australia,Practice 2,FP2,2018-03-23 16:00:00+11:00
+2018,1,Australian Grand Prix,Australia,Practice 3,FP3,2018-03-24 14:00:00+11:00
+2018,1,Australian Grand Prix,Australia,Qualifying,Q,2018-03-24 17:00:00+11:00
+2018,1,Australian Grand Prix,Australia,Race,R,2018-03-25 16:10:00+11:00
+2018,2,Bahrain Grand Prix,Bahrain,Practice 1,FP1,2018-04-06 14:00:00+03:00
+2018,2,Bahrain Grand Prix,Bahrain,Practice 2,FP2,2018-04-06 18:00:00+03:00
+2018,2,Bahrain Grand Prix,Bahrain,Practice 3,FP3,2018-04-07 15:00:00+03:00
+2018,2,Bahrain Grand Prix,Bahrain,Qualifying,Q,2018-04-07 18:00:00+03:00
+2018,2,Bahrain Grand Prix,Bahrain,Race,R,2018-04-08 18:10:00+03:00
+2018,3,Chinese Grand Prix,China,Practice 1,FP1,2018-04-13 10:00:00+08:00
+2018,3,Chinese Grand Prix,China,Practice 2,FP2,2018-04-13 14:00:00+08:00
+2018,3,Chinese Grand Prix,China,Practice 3,FP3,2018-04-14 11:00:00+08:00
+2018,3,Chinese Grand Prix,China,Qualifying,Q,2018-04-14 14:00:00+08:00
+2018,3,Chinese Grand Prix,China,Race,R,2018-04-15 14:10:00+08:00
+2018,4,Azerbaijan Grand Prix,Azerbaijan,Practice 1,FP1,2018-04-27 13:00:00+04:00
+2018,4,Azerbaijan Grand Prix,Azerbaijan,Practice 2,FP2,2018-04-27 17:00:00+04:00
+2018,4,Azerbaijan Grand Prix,Azerbaijan,Practice 3,FP3,2018-04-28 14:00:00+04:00
+2018,4,Azerbaijan Grand Prix,Azerbaijan,Qualifying,Q,2018-04-28 17:00:00+04:00
+2018,4,Azerbaijan Grand Prix,Azerbaijan,Race,R,2018-04-29 16:10:00+04:00
+2018,5,Spanish Grand Prix,Spain,Practice 1,FP1,2018-05-11 11:00:00+02:00
+2018,5,Spanish Grand Prix,Spain,Practice 2,FP2,2018-05-11 15:00:00+02:00
+2018,5,Spanish Grand Prix,Spain,Practice 3,FP3,2018-05-12 12:00:00+02:00
+2018,5,Spanish Grand Prix,Spain,Qualifying,Q,2018-05-12 15:00:00+02:00
+2018,5,Spanish Grand Prix,Spain,Race,R,2018-05-13 15:10:00+02:00
+2018,6,Monaco Grand Prix,Monaco,Practice 1,FP1,2018-05-24 11:00:00+02:00
+2018,6,Monaco Grand Prix,Monaco,Practice 2,FP2,2018-05-24 15:00:00+02:00
+2018,6,Monaco Grand Prix,Monaco,Practice 3,FP3,2018-05-26 12:00:00+02:00
+2018,6,Monaco Grand Prix,Monaco,Qualifying,Q,2018-05-26 15:00:00+02:00
+2018,6,Monaco Grand Prix,Monaco,Race,R,2018-05-27 15:10:00+02:00
+2018,7,Canadian Grand Prix,Canada,Practice 1,FP1,2018-06-08 10:00:00-04:00
+2018,7,Canadian Grand Prix,Canada,Practice 2,FP2,2018-06-08 14:00:00-04:00
+2018,7,Canadian Grand Prix,Canada,Practice 3,FP3,2018-06-09 11:00:00-04:00
+2018,7,Canadian Grand Prix,Canada,Qualifying,Q,2018-06-09 14:00:00-04:00
+2018,7,Canadian Grand Prix,Canada,Race,R,2018-06-10 14:10:00-04:00
+2018,8,French Grand Prix,France,Practice 1,FP1,2018-06-22 12:00:00+02:00
+2018,8,French Grand Prix,France,Practice 2,FP2,2018-06-22 16:00:00+02:00
+2018,8,French Grand Prix,France,Practice 3,FP3,2018-06-23 13:00:00+02:00
+2018,8,French Grand Prix,France,Qualifying,Q,2018-06-23 16:00:00+02:00
+2018,8,French Grand Prix,France,Race,R,2018-06-24 16:10:00+02:00
+2018,9,Austrian Grand Prix,Austria,Practice 1,FP1,2018-06-29 11:00:00+02:00
+2018,9,Austrian Grand Prix,Austria,Practice 2,FP2,2018-06-29 15:00:00+02:00
+2018,9,Austrian Grand Prix,Austria,Practice 3,FP3,2018-06-30 12:00:00+02:00
+2018,9,Austrian Grand Prix,Austria,Qualifying,Q,2018-06-30 15:00:00+02:00
+2018,9,Austrian Grand Prix,Austria,Race,R,2018-07-01 15:10:00+02:00
+2018,10,British Grand Prix,Great Britain,Practice 1,FP1,2018-07-06 10:00:00+01:00
+2018,10,British Grand Prix,Great Britain,Practice 2,FP2,2018-07-06 14:00:00+01:00
+2018,10,British Grand Prix,Great Britain,Practice 3,FP3,2018-07-07 11:00:00+01:00
+2018,10,British Grand Prix,Great Britain,Qualifying,Q,2018-07-07 14:00:00+01:00
+2018,10,British Grand Prix,Great Britain,Race,R,2018-07-08 14:10:00+01:00
+2018,11,German Grand Prix,Germany,Practice 1,FP1,2018-07-20 11:00:00+02:00
+2018,11,German Grand Prix,Germany,Practice 2,FP2,2018-07-20 15:00:00+02:00
+2018,11,German Grand Prix,Germany,Practice 3,FP3,2018-07-21 12:00:00+02:00
+2018,11,German Grand Prix,Germany,Qualifying,Q,2018-07-21 15:00:00+02:00
+2018,11,German Grand Prix,Germany,Race,R,2018-07-22 15:10:00+02:00
+2018,12,Hungarian Grand Prix,Hungary,Practice 1,FP1,2018-07-27 11:00:00+02:00
+2018,12,Hungarian Grand Prix,Hungary,Practice 2,FP2,2018-07-27 15:00:00+02:00
+2018,12,Hungarian Grand Prix,Hungary,Practice 3,FP3,2018-07-28 12:00:00+02:00
+2018,12,Hungarian Grand Prix,Hungary,Qualifying,Q,2018-07-28 15:00:00+02:00
+2018,12,Hungarian Grand Prix,Hungary,Race,R,2018-07-29 15:10:00+02:00
+2018,13,Belgian Grand Prix,Belgium,Practice 1,FP1,2018-08-24 11:00:00+02:00
+2018,13,Belgian Grand Prix,Belgium,Practice 2,FP2,2018-08-24 15:00:00+02:00
+2018,13,Belgian Grand Prix,Belgium,Practice 3,FP3,2018-08-25 12:00:00+02:00
+2018,13,Belgian Grand Prix,Belgium,Qualifying,Q,2018-08-25 15:00:00+02:00
+2018,13,Belgian Grand Prix,Belgium,Race,R,2018-08-26 15:10:00+02:00
+2018,14,Italian Grand Prix,Italy,Practice 1,FP1,2018-08-31 11:00:00+02:00
+2018,14,Italian Grand Prix,Italy,Practice 2,FP2,2018-08-31 15:00:00+02:00
+2018,14,Italian Grand Prix,Italy,Practice 3,FP3,2018-09-01 12:00:00+02:00
+2018,14,Italian Grand Prix,Italy,Qualifying,Q,2018-09-01 15:00:00+02:00
+2018,14,Italian Grand Prix,Italy,Race,R,2018-09-02 15:10:00+02:00
+2018,15,Singapore Grand Prix,Singapore,Practice 1,FP1,2018-09-14 16:30:00+08:00
+2018,15,Singapore Grand Prix,Singapore,Practice 2,FP2,2018-09-14 20:30:00+08:00
+2018,15,Singapore Grand Prix,Singapore,Practice 3,FP3,2018-09-15 18:00:00+08:00
+2018,15,Singapore Grand Prix,Singapore,Qualifying,Q,2018-09-15 21:00:00+08:00
+2018,15,Singapore Grand Prix,Singapore,Race,R,2018-09-16 20:10:00+08:00
+2018,16,Russian Grand Prix,Russia,Practice 1,FP1,2018-09-28 11:00:00+03:00
+2018,16,Russian Grand Prix,Russia,Practice 2,FP2,2018-09-28 15:00:00+03:00
+2018,16,Russian Grand Prix,Russia,Practice 3,FP3,2018-09-29 12:00:00+03:00
+2018,16,Russian Grand Prix,Russia,Qualifying,Q,2018-09-29 15:00:00+03:00
+2018,16,Russian Grand Prix,Russia,Race,R,2018-09-30 14:10:00+03:00
+2018,17,Japanese Grand Prix,Japan,Practice 1,FP1,2018-10-05 10:00:00+09:00
+2018,17,Japanese Grand Prix,Japan,Practice 2,FP2,2018-10-05 14:00:00+09:00
+2018,17,Japanese Grand Prix,Japan,Practice 3,FP3,2018-10-06 12:00:00+09:00
+2018,17,Japanese Grand Prix,Japan,Qualifying,Q,2018-10-06 15:00:00+09:00
+2018,17,Japanese Grand Prix,Japan,Race,R,2018-10-07 14:10:00+09:00
+2018,18,United States Grand Prix,United States,Practice 1,FP1,2018-10-19 10:00:00-05:00
+2018,18,United States Grand Prix,United States,Practice 2,FP2,2018-10-19 14:00:00-05:00
+2018,18,United States Grand Prix,United States,Practice 3,FP3,2018-10-20 13:00:00-05:00
+2018,18,United States Grand Prix,United States,Qualifying,Q,2018-10-20 16:00:00-05:00
+2018,18,United States Grand Prix,United States,Race,R,2018-10-21 13:10:00-05:00
+2018,19,Mexican Grand Prix,Mexico,Practice 1,FP1,2018-10-26 10:00:00-06:00
+2018,19,Mexican Grand Prix,Mexico,Practice 2,FP2,2018-10-26 14:00:00-06:00
+2018,19,Mexican Grand Prix,Mexico,Practice 3,FP3,2018-10-27 10:00:00-06:00
+2018,19,Mexican Grand Prix,Mexico,Qualifying,Q,2018-10-27 13:00:00-06:00
+2018,19,Mexican Grand Prix,Mexico,Race,R,2018-10-28 13:10:00-06:00
+2018,20,Brazilian Grand Prix,Brazil,Practice 1,FP1,2018-11-09 11:00:00-02:00
+2018,20,Brazilian Grand Prix,Brazil,Practice 2,FP2,2018-11-09 15:00:00-02:00
+2018,20,Brazilian Grand Prix,Brazil,Practice 3,FP3,2018-11-10 12:00:00-02:00
+2018,20,Brazilian Grand Prix,Brazil,Qualifying,Q,2018-11-10 15:00:00-02:00
+2018,20,Brazilian Grand Prix,Brazil,Race,R,2018-11-11 15:10:00-02:00
+2018,21,Abu Dhabi Grand Prix,United Arab Emirates,Practice 1,FP1,2018-11-23 13:00:00+04:00
+2018,21,Abu Dhabi Grand Prix,United Arab Emirates,Practice 2,FP2,2018-11-23 17:00:00+04:00
+2018,21,Abu Dhabi Grand Prix,United Arab Emirates,Practice 3,FP3,2018-11-24 14:00:00+04:00
+2018,21,Abu Dhabi Grand Prix,United Arab Emirates,Qualifying,Q,2018-11-24 17:00:00+04:00
+2018,21,Abu Dhabi Grand Prix,United Arab Emirates,Race,R,2018-11-25 17:10:00+04:00
+2019,1,Australian Grand Prix,Australia,Practice 1,FP1,2019-03-15 12:00:00+11:00
+2019,1,Australian Grand Prix,Australia,Practice 2,FP2,2019-03-15 16:00:00+11:00
+2019,1,Australian Grand Prix,Australia,Practice 3,FP3,2019-03-16 14:00:00+11:00
+2019,1,Australian Grand Prix,Australia,Qualifying,Q,2019-03-16 17:00:00+11:00
+2019,1,Australian Grand Prix,Australia,Race,R,2019-03-17 16:10:00+11:00
+2019,2,Bahrain Grand Prix,Bahrain,Practice 1,FP1,2019-03-29 14:00:00+03:00
+2019,2,Bahrain Grand Prix,Bahrain,Practice 2,FP2,2019-03-29 18:00:00+03:00
+2019,2,Bahrain Grand Prix,Bahrain,Practice 3,FP3,2019-03-30 15:00:00+03:00
+2019,2,Bahrain Grand Prix,Bahrain,Qualifying,Q,2019-03-30 18:00:00+03:00
+2019,2,Bahrain Grand Prix,Bahrain,Race,R,2019-03-31 18:10:00+03:00
+2019,3,Chinese Grand Prix,China,Practice 1,FP1,2019-04-12 10:00:00+08:00
+2019,3,Chinese Grand Prix,China,Practice 2,FP2,2019-04-12 14:00:00+08:00
+2019,3,Chinese Grand Prix,China,Practice 3,FP3,2019-04-13 11:00:00+08:00
+2019,3,Chinese Grand Prix,China,Qualifying,Q,2019-04-13 14:00:00+08:00
+2019,3,Chinese Grand Prix,China,Race,R,2019-04-14 14:10:00+08:00
+2019,4,Azerbaijan Grand Prix,Azerbaijan,Practice 1,FP1,2019-04-26 13:00:00+04:00
+2019,4,Azerbaijan Grand Prix,Azerbaijan,Practice 2,FP2,2019-04-26 17:00:00+04:00
+2019,4,Azerbaijan Grand Prix,Azerbaijan,Practice 3,FP3,2019-04-27 14:00:00+04:00
+2019,4,Azerbaijan Grand Prix,Azerbaijan,Qualifying,Q,2019-04-27 17:00:00+04:00
+2019,4,Azerbaijan Grand Prix,Azerbaijan,Race,R,2019-04-28 16:10:00+04:00
+2019,5,Spanish Grand Prix,Spain,Practice 1,FP1,2019-05-10 11:00:00+02:00
+2019,5,Spanish Grand Prix,Spain,Practice 2,FP2,2019-05-10 15:00:00+02:00
+2019,5,Spanish Grand Prix,Spain,Practice 3,FP3,2019-05-11 12:00:00+02:00
+2019,5,Spanish Grand Prix,Spain,Qualifying,Q,2019-05-11 15:00:00+02:00
+2019,5,Spanish Grand Prix,Spain,Race,R,2019-05-12 15:10:00+02:00
+2019,6,Monaco Grand Prix,Monaco,Practice 1,FP1,2019-05-23 11:00:00+02:00
+2019,6,Monaco Grand Prix,Monaco,Practice 2,FP2,2019-05-23 15:00:00+02:00
+2019,6,Monaco Grand Prix,Monaco,Practice 3,FP3,2019-05-25 12:00:00+02:00
+2019,6,Monaco Grand Prix,Monaco,Qualifying,Q,2019-05-25 15:00:00+02:00
+2019,6,Monaco Grand Prix,Monaco,Race,R,2019-05-26 15:10:00+02:00
+2019,7,Canadian Grand Prix,Canada,Practice 1,FP1,2019-06-07 10:00:00-04:00
+2019,7,Canadian Grand Prix,Canada,Practice 2,FP2,2019-06-07 14:00:00-04:00
+2019,7,Canadian Grand Prix,Canada,Practice 3,FP3,2019-06-08 11:00:00-04:00
+2019,7,Canadian Grand Prix,Canada,Qualifying,Q,2019-06-08 14:00:00-04:00
+2019,7,Canadian Grand Prix,Canada,Race,R,2019-06-09 14:10:00-04:00
+2019,8,French Grand Prix,France,Practice 1,FP1,2019-06-21 11:00:00+02:00
+2019,8,French Grand Prix,France,Practice 2,FP2,2019-06-21 15:00:00+02:00
+2019,8,French Grand Prix,France,Practice 3,FP3,2019-06-22 12:00:00+02:00
+2019,8,French Grand Prix,France,Qualifying,Q,2019-06-22 15:00:00+02:00
+2019,8,French Grand Prix,France,Race,R,2019-06-23 15:10:00+02:00
+2019,9,Austrian Grand Prix,Austria,Practice 1,FP1,2019-06-28 11:00:00+02:00
+2019,9,Austrian Grand Prix,Austria,Practice 2,FP2,2019-06-28 15:00:00+02:00
+2019,9,Austrian Grand Prix,Austria,Practice 3,FP3,2019-06-29 12:00:00+02:00
+2019,9,Austrian Grand Prix,Austria,Qualifying,Q,2019-06-29 15:00:00+02:00
+2019,9,Austrian Grand Prix,Austria,Race,R,2019-06-30 15:10:00+02:00
+2019,10,British Grand Prix,Great Britain,Practice 1,FP1,2019-07-12 10:00:00+01:00
+2019,10,British Grand Prix,Great Britain,Practice 2,FP2,2019-07-12 14:00:00+01:00
+2019,10,British Grand Prix,Great Britain,Practice 3,FP3,2019-07-13 11:00:00+01:00
+2019,10,British Grand Prix,Great Britain,Qualifying,Q,2019-07-13 14:00:00+01:00
+2019,10,British Grand Prix,Great Britain,Race,R,2019-07-14 14:10:00+01:00
+2019,11,German Grand Prix,Germany,Practice 1,FP1,2019-07-26 11:00:00+02:00
+2019,11,German Grand Prix,Germany,Practice 2,FP2,2019-07-26 15:00:00+02:00
+2019,11,German Grand Prix,Germany,Practice 3,FP3,2019-07-27 12:00:00+02:00
+2019,11,German Grand Prix,Germany,Qualifying,Q,2019-07-27 15:00:00+02:00
+2019,11,German Grand Prix,Germany,Race,R,2019-07-28 15:10:00+02:00
+2019,12,Hungarian Grand Prix,Hungary,Practice 1,FP1,2019-08-02 11:00:00+02:00
+2019,12,Hungarian Grand Prix,Hungary,Practice 2,FP2,2019-08-02 15:00:00+02:00
+2019,12,Hungarian Grand Prix,Hungary,Practice 3,FP3,2019-08-03 12:00:00+02:00
+2019,12,Hungarian Grand Prix,Hungary,Qualifying,Q,2019-08-03 15:00:00+02:00
+2019,12,Hungarian Grand Prix,Hungary,Race,R,2019-08-04 15:10:00+02:00
+2019,13,Belgian Grand Prix,Belgium,Practice 1,FP1,2019-08-30 11:00:00+02:00
+2019,13,Belgian Grand Prix,Belgium,Practice 2,FP2,2019-08-30 15:00:00+02:00
+2019,13,Belgian Grand Prix,Belgium,Practice 3,FP3,2019-08-31 12:00:00+02:00
+2019,13,Belgian Grand Prix,Belgium,Qualifying,Q,2019-08-31 15:00:00+02:00
+2019,13,Belgian Grand Prix,Belgium,Race,R,2019-09-01 15:10:00+02:00
+2019,14,Italian Grand Prix,Italy,Practice 1,FP1,2019-09-06 11:00:00+02:00
+2019,14,Italian Grand Prix,Italy,Practice 2,FP2,2019-09-06 15:00:00+02:00
+2019,14,Italian Grand Prix,Italy,Practice 3,FP3,2019-09-07 12:00:00+02:00
+2019,14,Italian Grand Prix,Italy,Qualifying,Q,2019-09-07 15:00:00+02:00
+2019,14,Italian Grand Prix,Italy,Race,R,2019-09-08 15:10:00+02:00
+2019,15,Singapore Grand Prix,Singapore,Practice 1,FP1,2019-09-20 16:30:00+08:00
+2019,15,Singapore Grand Prix,Singapore,Practice 2,FP2,2019-09-20 20:30:00+08:00
+2019,15,Singapore Grand Prix,Singapore,Practice 3,FP3,2019-09-21 18:00:00+08:00
+2019,15,Singapore Grand Prix,Singapore,Qualifying,Q,2019-09-21 21:00:00+08:00
+2019,15,Singapore Grand Prix,Singapore,Race,R,2019-09-22 20:10:00+08:00
+2019,16,Russian Grand Prix,Russia,Practice 1,FP1,2019-09-27 11:00:00+03:00
+2019,16,Russian Grand Prix,Russia,Practice 2,FP2,2019-09-27 15:00:00+03:00
+2019,16,Russian Grand Prix,Russia,Practice 3,FP3,2019-09-28 12:00:00+03:00
+2019,16,Russian Grand Prix,Russia,Qualifying,Q,2019-09-28 15:00:00+03:00
+2019,16,Russian Grand Prix,Russia,Race,R,2019-09-29 14:10:00+03:00
+2019,17,Japanese Grand Prix,Japan,Practice 1,FP1,2019-10-11 10:00:00+09:00
+2019,17,Japanese Grand Prix,Japan,Practice 2,FP2,2019-10-11 14:00:00+09:00
+2019,17,Japanese Grand Prix,Japan,Practice 3,FP3,2019-10-12 12:00:00+09:00
+2019,17,Japanese Grand Prix,Japan,Qualifying,Q,2019-10-13 10:00:00+09:00
+2019,17,Japanese Grand Prix,Japan,Race,R,2019-10-13 14:10:00+09:00
+2019,18,Mexican Grand Prix,Mexico,Practice 1,FP1,2019-10-25 10:00:00-06:00
+2019,18,Mexican Grand Prix,Mexico,Practice 2,FP2,2019-10-25 14:00:00-06:00
+2019,18,Mexican Grand Prix,Mexico,Practice 3,FP3,2019-10-26 10:00:00-06:00
+2019,18,Mexican Grand Prix,Mexico,Qualifying,Q,2019-10-26 13:00:00-06:00
+2019,18,Mexican Grand Prix,Mexico,Race,R,2019-10-27 13:10:00-06:00
+2019,19,United States Grand Prix,United States,Practice 1,FP1,2019-11-01 11:00:00-06:00
+2019,19,United States Grand Prix,United States,Practice 2,FP2,2019-11-01 15:00:00-06:00
+2019,19,United States Grand Prix,United States,Practice 3,FP3,2019-11-02 13:00:00-06:00
+2019,19,United States Grand Prix,United States,Qualifying,Q,2019-11-02 16:00:00-06:00
+2019,19,United States Grand Prix,United States,Race,R,2019-11-03 13:10:00-06:00
+2019,20,Brazilian Grand Prix,Brazil,Practice 1,FP1,2019-11-15 11:00:00-03:00
+2019,20,Brazilian Grand Prix,Brazil,Practice 2,FP2,2019-11-15 15:00:00-03:00
+2019,20,Brazilian Grand Prix,Brazil,Practice 3,FP3,2019-11-16 12:00:00-03:00
+2019,20,Brazilian Grand Prix,Brazil,Qualifying,Q,2019-11-16 15:00:00-03:00
+2019,20,Brazilian Grand Prix,Brazil,Race,R,2019-11-17 14:10:00-03:00
+2019,21,Abu Dhabi Grand Prix,Abu Dhabi,Practice 1,FP1,2019-11-29 13:00:00+04:00
+2019,21,Abu Dhabi Grand Prix,Abu Dhabi,Practice 2,FP2,2019-11-29 17:00:00+04:00
+2019,21,Abu Dhabi Grand Prix,Abu Dhabi,Practice 3,FP3,2019-11-30 14:00:00+04:00
+2019,21,Abu Dhabi Grand Prix,Abu Dhabi,Qualifying,Q,2019-11-30 17:00:00+04:00
+2019,21,Abu Dhabi Grand Prix,Abu Dhabi,Race,R,2019-12-01 17:10:00+04:00
+2020,1,Austrian Grand Prix,Austria,Practice 1,FP1,2020-07-03 11:00:00+02:00
+2020,1,Austrian Grand Prix,Austria,Practice 2,FP2,2020-07-03 15:00:00+02:00
+2020,1,Austrian Grand Prix,Austria,Practice 3,FP3,2020-07-04 12:00:00+02:00
+2020,1,Austrian Grand Prix,Austria,Qualifying,Q,2020-07-04 15:00:00+02:00
+2020,1,Austrian Grand Prix,Austria,Race,R,2020-07-05 15:10:00+02:00
+2020,2,Styrian Grand Prix,Austria,Practice 1,FP1,2020-07-10 11:00:00+02:00
+2020,2,Styrian Grand Prix,Austria,Practice 2,FP2,2020-07-10 15:00:00+02:00
+2020,2,Styrian Grand Prix,Austria,Practice 3,FP3,2020-07-11 12:00:00+02:00
+2020,2,Styrian Grand Prix,Austria,Qualifying,Q,2020-07-11 15:00:00+02:00
+2020,2,Styrian Grand Prix,Austria,Race,R,2020-07-12 15:10:00+02:00
+2020,3,Hungarian Grand Prix,Hungary,Practice 1,FP1,2020-07-17 11:00:00+02:00
+2020,3,Hungarian Grand Prix,Hungary,Practice 2,FP2,2020-07-17 15:00:00+02:00
+2020,3,Hungarian Grand Prix,Hungary,Practice 3,FP3,2020-07-18 12:00:00+02:00
+2020,3,Hungarian Grand Prix,Hungary,Qualifying,Q,2020-07-18 15:00:00+02:00
+2020,3,Hungarian Grand Prix,Hungary,Race,R,2020-07-19 15:10:00+02:00
+2020,4,British Grand Prix,Great Britain,Practice 1,FP1,2020-07-31 11:00:00+01:00
+2020,4,British Grand Prix,Great Britain,Practice 2,FP2,2020-07-31 15:00:00+01:00
+2020,4,British Grand Prix,Great Britain,Practice 3,FP3,2020-08-01 11:00:00+01:00
+2020,4,British Grand Prix,Great Britain,Qualifying,Q,2020-08-01 14:00:00+01:00
+2020,4,British Grand Prix,Great Britain,Race,R,2020-08-02 14:10:00+01:00
+2020,5,70th Anniversary Grand Prix,Great Britain,Practice 1,FP1,2020-08-07 11:00:00+01:00
+2020,5,70th Anniversary Grand Prix,Great Britain,Practice 2,FP2,2020-08-07 15:00:00+01:00
+2020,5,70th Anniversary Grand Prix,Great Britain,Practice 3,FP3,2020-08-08 11:00:00+01:00
+2020,5,70th Anniversary Grand Prix,Great Britain,Qualifying,Q,2020-08-08 14:00:00+01:00
+2020,5,70th Anniversary Grand Prix,Great Britain,Race,R,2020-08-09 14:10:00+01:00
+2020,6,Spanish Grand Prix,Spain,Practice 1,FP1,2020-08-14 11:00:00+02:00
+2020,6,Spanish Grand Prix,Spain,Practice 2,FP2,2020-08-14 15:00:00+02:00
+2020,6,Spanish Grand Prix,Spain,Practice 3,FP3,2020-08-15 12:00:00+02:00
+2020,6,Spanish Grand Prix,Spain,Qualifying,Q,2020-08-15 15:00:00+02:00
+2020,6,Spanish Grand Prix,Spain,Race,R,2020-08-16 15:10:00+02:00
+2020,7,Belgian Grand Prix,Belgium,Practice 1,FP1,2020-08-28 11:00:00+02:00
+2020,7,Belgian Grand Prix,Belgium,Practice 2,FP2,2020-08-28 15:00:00+02:00
+2020,7,Belgian Grand Prix,Belgium,Practice 3,FP3,2020-08-29 12:00:00+02:00
+2020,7,Belgian Grand Prix,Belgium,Qualifying,Q,2020-08-29 15:00:00+02:00
+2020,7,Belgian Grand Prix,Belgium,Race,R,2020-08-30 15:10:00+02:00
+2020,8,Italian Grand Prix,Italy,Practice 1,FP1,2020-09-04 11:00:00+02:00
+2020,8,Italian Grand Prix,Italy,Practice 2,FP2,2020-09-04 15:00:00+02:00
+2020,8,Italian Grand Prix,Italy,Practice 3,FP3,2020-09-05 12:00:00+02:00
+2020,8,Italian Grand Prix,Italy,Qualifying,Q,2020-09-05 15:00:00+02:00
+2020,8,Italian Grand Prix,Italy,Race,R,2020-09-06 15:10:00+02:00
+2020,9,Tuscan Grand Prix,Italy,Practice 1,FP1,2020-09-11 11:00:00+02:00
+2020,9,Tuscan Grand Prix,Italy,Practice 2,FP2,2020-09-11 15:00:00+02:00
+2020,9,Tuscan Grand Prix,Italy,Practice 3,FP3,2020-09-12 12:00:00+02:00
+2020,9,Tuscan Grand Prix,Italy,Qualifying,Q,2020-09-12 15:00:00+02:00
+2020,9,Tuscan Grand Prix,Italy,Race,R,2020-09-13 15:10:00+02:00
+2020,10,Russian Grand Prix,Russia,Practice 1,FP1,2020-09-25 11:00:00+03:00
+2020,10,Russian Grand Prix,Russia,Practice 2,FP2,2020-09-25 15:00:00+03:00
+2020,10,Russian Grand Prix,Russia,Practice 3,FP3,2020-09-26 12:00:00+03:00
+2020,10,Russian Grand Prix,Russia,Qualifying,Q,2020-09-26 15:00:00+03:00
+2020,10,Russian Grand Prix,Russia,Race,R,2020-09-27 14:10:00+03:00
+2020,11,Eifel Grand Prix,Germany,Practice 1,FP1,2020-10-09 11:00:00+02:00
+2020,11,Eifel Grand Prix,Germany,Practice 2,FP2,2020-10-09 15:00:00+02:00
+2020,11,Eifel Grand Prix,Germany,Practice 3,FP3,2020-10-10 12:00:00+02:00
+2020,11,Eifel Grand Prix,Germany,Qualifying,Q,2020-10-10 15:00:00+02:00
+2020,11,Eifel Grand Prix,Germany,Race,R,2020-10-11 14:10:00+02:00
+2020,12,Portuguese Grand Prix,Portugal,Practice 1,FP1,2020-10-23 11:00:00+00:00
+2020,12,Portuguese Grand Prix,Portugal,Practice 2,FP2,2020-10-23 15:00:00+00:00
+2020,12,Portuguese Grand Prix,Portugal,Practice 3,FP3,2020-10-24 11:00:00+00:00
+2020,12,Portuguese Grand Prix,Portugal,Qualifying,Q,2020-10-24 14:00:00+00:00
+2020,12,Portuguese Grand Prix,Portugal,Race,R,2020-10-25 13:10:00+00:00
+2020,13,Emilia Romagna Grand Prix,Italy,Practice 1,FP1,2020-10-31 10:00:00+01:00
+2020,13,Emilia Romagna Grand Prix,Italy,Qualifying,Q,2020-10-31 14:00:00+01:00
+2020,13,Emilia Romagna Grand Prix,Italy,Race,R,2020-11-01 13:10:00+01:00
+2020,14,Turkish Grand Prix,Turkey,Practice 1,FP1,2020-11-13 11:00:00+03:00
+2020,14,Turkish Grand Prix,Turkey,Practice 2,FP2,2020-11-13 15:00:00+03:00
+2020,14,Turkish Grand Prix,Turkey,Practice 3,FP3,2020-11-14 12:00:00+03:00
+2020,14,Turkish Grand Prix,Turkey,Qualifying,Q,2020-11-14 15:00:00+03:00
+2020,14,Turkish Grand Prix,Turkey,Race,R,2020-11-15 13:10:00+03:00
+2020,15,Bahrain Grand Prix,Bahrain,Practice 1,FP1,2020-11-27 14:00:00+03:00
+2020,15,Bahrain Grand Prix,Bahrain,Practice 2,FP2,2020-11-27 18:00:00+03:00
+2020,15,Bahrain Grand Prix,Bahrain,Practice 3,FP3,2020-11-28 14:00:00+03:00
+2020,15,Bahrain Grand Prix,Bahrain,Qualifying,Q,2020-11-28 17:00:00+03:00
+2020,15,Bahrain Grand Prix,Bahrain,Race,R,2020-11-29 17:10:00+03:00
+2020,16,Sakhir Grand Prix,Bahrain,Practice 1,FP1,2020-12-04 16:30:00+03:00
+2020,16,Sakhir Grand Prix,Bahrain,Practice 2,FP2,2020-12-04 20:30:00+03:00
+2020,16,Sakhir Grand Prix,Bahrain,Practice 3,FP3,2020-12-05 17:00:00+03:00
+2020,16,Sakhir Grand Prix,Bahrain,Qualifying,Q,2020-12-05 20:00:00+03:00
+2020,16,Sakhir Grand Prix,Bahrain,Race,R,2020-12-06 20:10:00+03:00
+2020,17,Abu Dhabi Grand Prix,Abu Dhabi,Practice 1,FP1,2020-12-11 13:00:00+04:00
+2020,17,Abu Dhabi Grand Prix,Abu Dhabi,Practice 2,FP2,2020-12-11 17:00:00+04:00
+2020,17,Abu Dhabi Grand Prix,Abu Dhabi,Practice 3,FP3,2020-12-12 14:00:00+04:00
+2020,17,Abu Dhabi Grand Prix,Abu Dhabi,Qualifying,Q,2020-12-12 17:00:00+04:00
+2020,17,Abu Dhabi Grand Prix,Abu Dhabi,Race,R,2020-12-13 17:10:00+04:00
+2021,1,Bahrain Grand Prix,Bahrain,Practice 1,FP1,2021-03-26 14:30:00+03:00
+2021,1,Bahrain Grand Prix,Bahrain,Practice 2,FP2,2021-03-26 18:00:00+03:00
+2021,1,Bahrain Grand Prix,Bahrain,Practice 3,FP3,2021-03-27 15:00:00+03:00
+2021,1,Bahrain Grand Prix,Bahrain,Qualifying,Q,2021-03-27 18:00:00+03:00
+2021,1,Bahrain Grand Prix,Bahrain,Race,R,2021-03-28 18:00:00+03:00
+2021,2,Emilia Romagna Grand Prix,Italy,Practice 1,FP1,2021-04-16 11:00:00+02:00
+2021,2,Emilia Romagna Grand Prix,Italy,Practice 2,FP2,2021-04-16 14:30:00+02:00
+2021,2,Emilia Romagna Grand Prix,Italy,Practice 3,FP3,2021-04-17 11:00:00+02:00
+2021,2,Emilia Romagna Grand Prix,Italy,Qualifying,Q,2021-04-17 14:00:00+02:00
+2021,2,Emilia Romagna Grand Prix,Italy,Race,R,2021-04-18 15:00:00+02:00
+2021,3,Portuguese Grand Prix,Portugal,Practice 1,FP1,2021-04-30 11:30:00+01:00
+2021,3,Portuguese Grand Prix,Portugal,Practice 2,FP2,2021-04-30 15:00:00+01:00
+2021,3,Portuguese Grand Prix,Portugal,Practice 3,FP3,2021-05-01 12:00:00+01:00
+2021,3,Portuguese Grand Prix,Portugal,Qualifying,Q,2021-05-01 15:00:00+01:00
+2021,3,Portuguese Grand Prix,Portugal,Race,R,2021-05-02 15:00:00+01:00
+2021,4,Spanish Grand Prix,Spain,Practice 1,FP1,2021-05-07 11:30:00+02:00
+2021,4,Spanish Grand Prix,Spain,Practice 2,FP2,2021-05-07 15:00:00+02:00
+2021,4,Spanish Grand Prix,Spain,Practice 3,FP3,2021-05-08 12:00:00+02:00
+2021,4,Spanish Grand Prix,Spain,Qualifying,Q,2021-05-08 15:00:00+02:00
+2021,4,Spanish Grand Prix,Spain,Race,R,2021-05-09 15:00:00+02:00
+2021,5,Monaco Grand Prix,Monaco,Practice 1,FP1,2021-05-20 11:30:00+02:00
+2021,5,Monaco Grand Prix,Monaco,Practice 2,FP2,2021-05-20 15:00:00+02:00
+2021,5,Monaco Grand Prix,Monaco,Practice 3,FP3,2021-05-22 12:00:00+02:00
+2021,5,Monaco Grand Prix,Monaco,Qualifying,Q,2021-05-22 15:00:00+02:00
+2021,5,Monaco Grand Prix,Monaco,Race,R,2021-05-23 15:00:00+02:00
+2021,6,Azerbaijan Grand Prix,Azerbaijan,Practice 1,FP1,2021-06-04 12:30:00+04:00
+2021,6,Azerbaijan Grand Prix,Azerbaijan,Practice 2,FP2,2021-06-04 16:00:00+04:00
+2021,6,Azerbaijan Grand Prix,Azerbaijan,Practice 3,FP3,2021-06-05 13:00:00+04:00
+2021,6,Azerbaijan Grand Prix,Azerbaijan,Qualifying,Q,2021-06-05 16:00:00+04:00
+2021,6,Azerbaijan Grand Prix,Azerbaijan,Race,R,2021-06-06 16:00:00+04:00
+2021,7,French Grand Prix,France,Practice 1,FP1,2021-06-18 11:30:00+02:00
+2021,7,French Grand Prix,France,Practice 2,FP2,2021-06-18 15:00:00+02:00
+2021,7,French Grand Prix,France,Practice 3,FP3,2021-06-19 12:00:00+02:00
+2021,7,French Grand Prix,France,Qualifying,Q,2021-06-19 15:00:00+02:00
+2021,7,French Grand Prix,France,Race,R,2021-06-20 15:00:00+02:00
+2021,8,Styrian Grand Prix,Austria,Practice 1,FP1,2021-06-25 11:30:00+02:00
+2021,8,Styrian Grand Prix,Austria,Practice 2,FP2,2021-06-25 15:00:00+02:00
+2021,8,Styrian Grand Prix,Austria,Practice 3,FP3,2021-06-26 12:00:00+02:00
+2021,8,Styrian Grand Prix,Austria,Qualifying,Q,2021-06-26 15:00:00+02:00
+2021,8,Styrian Grand Prix,Austria,Race,R,2021-06-27 15:00:00+02:00
+2021,9,Austrian Grand Prix,Austria,Practice 1,FP1,2021-07-02 11:30:00+02:00
+2021,9,Austrian Grand Prix,Austria,Practice 2,FP2,2021-07-02 15:00:00+02:00
+2021,9,Austrian Grand Prix,Austria,Practice 3,FP3,2021-07-03 12:00:00+02:00
+2021,9,Austrian Grand Prix,Austria,Qualifying,Q,2021-07-03 15:00:00+02:00
+2021,9,Austrian Grand Prix,Austria,Race,R,2021-07-04 15:00:00+02:00
+2021,10,British Grand Prix,Great Britain,Practice 1,FP1,2021-07-16 14:30:00+01:00
+2021,10,British Grand Prix,Great Britain,Qualifying,Q,2021-07-16 18:00:00+01:00
+2021,10,British Grand Prix,Great Britain,Practice 2,FP2,2021-07-17 12:00:00+01:00
+2021,10,British Grand Prix,Great Britain,Sprint,S,2021-07-17 16:30:00+01:00
+2021,10,British Grand Prix,Great Britain,Race,R,2021-07-18 15:00:00+01:00
+2021,11,Hungarian Grand Prix,Hungary,Practice 1,FP1,2021-07-30 11:30:00+02:00
+2021,11,Hungarian Grand Prix,Hungary,Practice 2,FP2,2021-07-30 15:00:00+02:00
+2021,11,Hungarian Grand Prix,Hungary,Practice 3,FP3,2021-07-31 12:00:00+02:00
+2021,11,Hungarian Grand Prix,Hungary,Qualifying,Q,2021-07-31 15:00:00+02:00
+2021,11,Hungarian Grand Prix,Hungary,Race,R,2021-08-01 15:00:00+02:00
+2021,12,Belgian Grand Prix,Belgium,Practice 1,FP1,2021-08-27 11:30:00+02:00
+2021,12,Belgian Grand Prix,Belgium,Practice 2,FP2,2021-08-27 15:00:00+02:00
+2021,12,Belgian Grand Prix,Belgium,Practice 3,FP3,2021-08-28 12:00:00+02:00
+2021,12,Belgian Grand Prix,Belgium,Qualifying,Q,2021-08-28 15:00:00+02:00
+2021,12,Belgian Grand Prix,Belgium,Race,R,2021-08-29 15:00:00+02:00
+2021,13,Dutch Grand Prix,Netherlands,Practice 1,FP1,2021-09-03 11:30:00+02:00
+2021,13,Dutch Grand Prix,Netherlands,Practice 2,FP2,2021-09-03 15:00:00+02:00
+2021,13,Dutch Grand Prix,Netherlands,Practice 3,FP3,2021-09-04 12:00:00+02:00
+2021,13,Dutch Grand Prix,Netherlands,Qualifying,Q,2021-09-04 15:00:00+02:00
+2021,13,Dutch Grand Prix,Netherlands,Race,R,2021-09-05 15:00:00+02:00
+2021,14,Italian Grand Prix,Italy,Practice 1,FP1,2021-09-10 14:30:00+02:00
+2021,14,Italian Grand Prix,Italy,Qualifying,Q,2021-09-10 18:00:00+02:00
+2021,14,Italian Grand Prix,Italy,Practice 2,FP2,2021-09-11 12:00:00+02:00
+2021,14,Italian Grand Prix,Italy,Sprint,S,2021-09-11 16:30:00+02:00
+2021,14,Italian Grand Prix,Italy,Race,R,2021-09-12 15:00:00+02:00
+2021,15,Russian Grand Prix,Russia,Practice 1,FP1,2021-09-24 11:30:00+03:00
+2021,15,Russian Grand Prix,Russia,Practice 2,FP2,2021-09-24 15:00:00+03:00
+2021,15,Russian Grand Prix,Russia,Practice 3,FP3,2021-09-25 12:00:00+03:00
+2021,15,Russian Grand Prix,Russia,Qualifying,Q,2021-09-25 15:00:00+03:00
+2021,15,Russian Grand Prix,Russia,Race,R,2021-09-26 15:00:00+03:00
+2021,16,Turkish Grand Prix,Turkey,Practice 1,FP1,2021-10-08 11:30:00+03:00
+2021,16,Turkish Grand Prix,Turkey,Practice 2,FP2,2021-10-08 15:00:00+03:00
+2021,16,Turkish Grand Prix,Turkey,Practice 3,FP3,2021-10-09 12:00:00+03:00
+2021,16,Turkish Grand Prix,Turkey,Qualifying,Q,2021-10-09 15:00:00+03:00
+2021,16,Turkish Grand Prix,Turkey,Race,R,2021-10-10 15:00:00+03:00
+2021,17,United States Grand Prix,United States,Practice 1,FP1,2021-10-22 11:30:00-05:00
+2021,17,United States Grand Prix,United States,Practice 2,FP2,2021-10-22 15:00:00-05:00
+2021,17,United States Grand Prix,United States,Practice 3,FP3,2021-10-23 13:00:00-05:00
+2021,17,United States Grand Prix,United States,Qualifying,Q,2021-10-23 16:00:00-05:00
+2021,17,United States Grand Prix,United States,Race,R,2021-10-24 14:00:00-05:00
+2021,18,Mexico City Grand Prix,Mexico,Practice 1,FP1,2021-11-05 11:30:00-06:00
+2021,18,Mexico City Grand Prix,Mexico,Practice 2,FP2,2021-11-05 15:00:00-06:00
+2021,18,Mexico City Grand Prix,Mexico,Practice 3,FP3,2021-11-06 11:00:00-06:00
+2021,18,Mexico City Grand Prix,Mexico,Qualifying,Q,2021-11-06 14:00:00-06:00
+2021,18,Mexico City Grand Prix,Mexico,Race,R,2021-11-07 13:00:00-06:00
+2021,19,São Paulo Grand Prix,Brazil,Practice 1,FP1,2021-11-12 12:30:00-03:00
+2021,19,São Paulo Grand Prix,Brazil,Qualifying,Q,2021-11-12 16:00:00-03:00
+2021,19,São Paulo Grand Prix,Brazil,Practice 2,FP2,2021-11-13 12:00:00-03:00
+2021,19,São Paulo Grand Prix,Brazil,Sprint,S,2021-11-13 16:30:00-03:00
+2021,19,São Paulo Grand Prix,Brazil,Race,R,2021-11-14 14:00:00-03:00
+2021,20,Qatar Grand Prix,Qatar,Practice 1,FP1,2021-11-19 13:30:00+03:00
+2021,20,Qatar Grand Prix,Qatar,Practice 2,FP2,2021-11-19 17:00:00+03:00
+2021,20,Qatar Grand Prix,Qatar,Practice 3,FP3,2021-11-20 14:00:00+03:00
+2021,20,Qatar Grand Prix,Qatar,Qualifying,Q,2021-11-20 17:00:00+03:00
+2021,20,Qatar Grand Prix,Qatar,Race,R,2021-11-21 17:00:00+03:00
+2021,21,Saudi Arabian Grand Prix,Saudi Arabia,Practice 1,FP1,2021-12-03 16:30:00+03:00
+2021,21,Saudi Arabian Grand Prix,Saudi Arabia,Practice 2,FP2,2021-12-03 20:00:00+03:00
+2021,21,Saudi Arabian Grand Prix,Saudi Arabia,Practice 3,FP3,2021-12-04 17:00:00+03:00
+2021,21,Saudi Arabian Grand Prix,Saudi Arabia,Qualifying,Q,2021-12-04 20:00:00+03:00
+2021,21,Saudi Arabian Grand Prix,Saudi Arabia,Race,R,2021-12-05 20:30:00+03:00
+2021,22,Abu Dhabi Grand Prix,Abu Dhabi,Practice 1,FP1,2021-12-10 13:30:00+04:00
+2021,22,Abu Dhabi Grand Prix,Abu Dhabi,Practice 2,FP2,2021-12-10 17:00:00+04:00
+2021,22,Abu Dhabi Grand Prix,Abu Dhabi,Practice 3,FP3,2021-12-11 14:00:00+04:00
+2021,22,Abu Dhabi Grand Prix,Abu Dhabi,Qualifying,Q,2021-12-11 17:00:00+04:00
+2021,22,Abu Dhabi Grand Prix,Abu Dhabi,Race,R,2021-12-12 17:00:00+04:00
+2022,1,Bahrain Grand Prix,Bahrain,Practice 1,FP1,2022-03-18 15:00:00+03:00
+2022,1,Bahrain Grand Prix,Bahrain,Practice 2,FP2,2022-03-18 18:00:00+03:00
+2022,1,Bahrain Grand Prix,Bahrain,Practice 3,FP3,2022-03-19 15:00:00+03:00
+2022,1,Bahrain Grand Prix,Bahrain,Qualifying,Q,2022-03-19 18:00:00+03:00
+2022,1,Bahrain Grand Prix,Bahrain,Race,R,2022-03-20 18:00:00+03:00
+2022,2,Saudi Arabian Grand Prix,Saudi Arabia,Practice 1,FP1,2022-03-25 17:00:00+03:00
+2022,2,Saudi Arabian Grand Prix,Saudi Arabia,Practice 2,FP2,2022-03-25 20:00:00+03:00
+2022,2,Saudi Arabian Grand Prix,Saudi Arabia,Practice 3,FP3,2022-03-26 17:00:00+03:00
+2022,2,Saudi Arabian Grand Prix,Saudi Arabia,Qualifying,Q,2022-03-26 20:00:00+03:00
+2022,2,Saudi Arabian Grand Prix,Saudi Arabia,Race,R,2022-03-27 20:00:00+03:00
+2022,3,Australian Grand Prix,Australia,Practice 1,FP1,2022-04-08 13:00:00+10:00
+2022,3,Australian Grand Prix,Australia,Practice 2,FP2,2022-04-08 16:00:00+10:00
+2022,3,Australian Grand Prix,Australia,Practice 3,FP3,2022-04-09 13:00:00+10:00
+2022,3,Australian Grand Prix,Australia,Qualifying,Q,2022-04-09 16:00:00+10:00
+2022,3,Australian Grand Prix,Australia,Race,R,2022-04-10 15:00:00+10:00
+2022,4,Emilia Romagna Grand Prix,Italy,Practice 1,FP1,2022-04-22 13:30:00+02:00
+2022,4,Emilia Romagna Grand Prix,Italy,Qualifying,Q,2022-04-22 17:00:00+02:00
+2022,4,Emilia Romagna Grand Prix,Italy,Practice 2,FP2,2022-04-23 12:30:00+02:00
+2022,4,Emilia Romagna Grand Prix,Italy,Sprint,S,2022-04-23 16:30:00+02:00
+2022,4,Emilia Romagna Grand Prix,Italy,Race,R,2022-04-24 15:00:00+02:00
+2022,5,Miami Grand Prix,United States,Practice 1,FP1,2022-05-06 14:30:00-04:00
+2022,5,Miami Grand Prix,United States,Practice 2,FP2,2022-05-06 17:30:00-04:00
+2022,5,Miami Grand Prix,United States,Practice 3,FP3,2022-05-07 13:00:00-04:00
+2022,5,Miami Grand Prix,United States,Qualifying,Q,2022-05-07 16:00:00-04:00
+2022,5,Miami Grand Prix,United States,Race,R,2022-05-08 15:30:00-04:00
+2022,6,Spanish Grand Prix,Spain,Practice 1,FP1,2022-05-20 14:00:00+02:00
+2022,6,Spanish Grand Prix,Spain,Practice 2,FP2,2022-05-20 17:00:00+02:00
+2022,6,Spanish Grand Prix,Spain,Practice 3,FP3,2022-05-21 13:00:00+02:00
+2022,6,Spanish Grand Prix,Spain,Qualifying,Q,2022-05-21 16:00:00+02:00
+2022,6,Spanish Grand Prix,Spain,Race,R,2022-05-22 15:00:00+02:00
+2022,7,Monaco Grand Prix,Monaco,Practice 1,FP1,2022-05-27 14:00:00+02:00
+2022,7,Monaco Grand Prix,Monaco,Practice 2,FP2,2022-05-27 17:00:00+02:00
+2022,7,Monaco Grand Prix,Monaco,Practice 3,FP3,2022-05-28 13:00:00+02:00
+2022,7,Monaco Grand Prix,Monaco,Qualifying,Q,2022-05-28 16:00:00+02:00
+2022,7,Monaco Grand Prix,Monaco,Race,R,2022-05-29 15:00:00+02:00
+2022,8,Azerbaijan Grand Prix,Azerbaijan,Practice 1,FP1,2022-06-10 15:00:00+04:00
+2022,8,Azerbaijan Grand Prix,Azerbaijan,Practice 2,FP2,2022-06-10 18:00:00+04:00
+2022,8,Azerbaijan Grand Prix,Azerbaijan,Practice 3,FP3,2022-06-11 15:00:00+04:00
+2022,8,Azerbaijan Grand Prix,Azerbaijan,Qualifying,Q,2022-06-11 18:00:00+04:00
+2022,8,Azerbaijan Grand Prix,Azerbaijan,Race,R,2022-06-12 15:00:00+04:00
+2022,9,Canadian Grand Prix,Canada,Practice 1,FP1,2022-06-17 14:00:00-04:00
+2022,9,Canadian Grand Prix,Canada,Practice 2,FP2,2022-06-17 17:00:00-04:00
+2022,9,Canadian Grand Prix,Canada,Practice 3,FP3,2022-06-18 13:00:00-04:00
+2022,9,Canadian Grand Prix,Canada,Qualifying,Q,2022-06-18 16:00:00-04:00
+2022,9,Canadian Grand Prix,Canada,Race,R,2022-06-19 14:00:00-04:00
+2022,10,British Grand Prix,Great Britain,Practice 1,FP1,2022-07-01 13:00:00+01:00
+2022,10,British Grand Prix,Great Britain,Practice 2,FP2,2022-07-01 16:00:00+01:00
+2022,10,British Grand Prix,Great Britain,Practice 3,FP3,2022-07-02 12:00:00+01:00
+2022,10,British Grand Prix,Great Britain,Qualifying,Q,2022-07-02 15:00:00+01:00
+2022,10,British Grand Prix,Great Britain,Race,R,2022-07-03 15:00:00+01:00
+2022,11,Austrian Grand Prix,Austria,Practice 1,FP1,2022-07-08 13:30:00+02:00
+2022,11,Austrian Grand Prix,Austria,Qualifying,Q,2022-07-08 17:00:00+02:00
+2022,11,Austrian Grand Prix,Austria,Practice 2,FP2,2022-07-09 12:30:00+02:00
+2022,11,Austrian Grand Prix,Austria,Sprint,S,2022-07-09 16:30:00+02:00
+2022,11,Austrian Grand Prix,Austria,Race,R,2022-07-10 15:00:00+02:00
+2022,12,French Grand Prix,France,Practice 1,FP1,2022-07-22 14:00:00+02:00
+2022,12,French Grand Prix,France,Practice 2,FP2,2022-07-22 17:00:00+02:00
+2022,12,French Grand Prix,France,Practice 3,FP3,2022-07-23 13:00:00+02:00
+2022,12,French Grand Prix,France,Qualifying,Q,2022-07-23 16:00:00+02:00
+2022,12,French Grand Prix,France,Race,R,2022-07-24 15:00:00+02:00
+2022,13,Hungarian Grand Prix,Hungary,Practice 1,FP1,2022-07-29 14:00:00+02:00
+2022,13,Hungarian Grand Prix,Hungary,Practice 2,FP2,2022-07-29 17:00:00+02:00
+2022,13,Hungarian Grand Prix,Hungary,Practice 3,FP3,2022-07-30 13:00:00+02:00
+2022,13,Hungarian Grand Prix,Hungary,Qualifying,Q,2022-07-30 16:00:00+02:00
+2022,13,Hungarian Grand Prix,Hungary,Race,R,2022-07-31 15:00:00+02:00
+2022,14,Belgian Grand Prix,Belgium,Practice 1,FP1,2022-08-26 14:00:00+02:00
+2022,14,Belgian Grand Prix,Belgium,Practice 2,FP2,2022-08-26 17:00:00+02:00
+2022,14,Belgian Grand Prix,Belgium,Practice 3,FP3,2022-08-27 13:00:00+02:00
+2022,14,Belgian Grand Prix,Belgium,Qualifying,Q,2022-08-27 16:00:00+02:00
+2022,14,Belgian Grand Prix,Belgium,Race,R,2022-08-28 15:00:00+02:00
+2022,15,Dutch Grand Prix,Netherlands,Practice 1,FP1,2022-09-02 12:30:00+02:00
+2022,15,Dutch Grand Prix,Netherlands,Practice 2,FP2,2022-09-02 16:00:00+02:00
+2022,15,Dutch Grand Prix,Netherlands,Practice 3,FP3,2022-09-03 12:00:00+02:00
+2022,15,Dutch Grand Prix,Netherlands,Qualifying,Q,2022-09-03 15:00:00+02:00
+2022,15,Dutch Grand Prix,Netherlands,Race,R,2022-09-04 15:00:00+02:00
+2022,16,Italian Grand Prix,Italy,Practice 1,FP1,2022-09-09 14:00:00+02:00
+2022,16,Italian Grand Prix,Italy,Practice 2,FP2,2022-09-09 17:00:00+02:00
+2022,16,Italian Grand Prix,Italy,Practice 3,FP3,2022-09-10 13:00:00+02:00
+2022,16,Italian Grand Prix,Italy,Qualifying,Q,2022-09-10 16:00:00+02:00
+2022,16,Italian Grand Prix,Italy,Race,R,2022-09-11 15:00:00+02:00
+2022,17,Singapore Grand Prix,Singapore,Practice 1,FP1,2022-09-30 18:00:00+08:00
+2022,17,Singapore Grand Prix,Singapore,Practice 2,FP2,2022-09-30 21:00:00+08:00
+2022,17,Singapore Grand Prix,Singapore,Practice 3,FP3,2022-10-01 18:00:00+08:00
+2022,17,Singapore Grand Prix,Singapore,Qualifying,Q,2022-10-01 21:00:00+08:00
+2022,17,Singapore Grand Prix,Singapore,Race,R,2022-10-02 20:00:00+08:00
+2022,18,Japanese Grand Prix,Japan,Practice 1,FP1,2022-10-07 12:00:00+09:00
+2022,18,Japanese Grand Prix,Japan,Practice 2,FP2,2022-10-07 15:00:00+09:00
+2022,18,Japanese Grand Prix,Japan,Practice 3,FP3,2022-10-08 12:00:00+09:00
+2022,18,Japanese Grand Prix,Japan,Qualifying,Q,2022-10-08 15:00:00+09:00
+2022,18,Japanese Grand Prix,Japan,Race,R,2022-10-09 14:00:00+09:00
+2022,19,United States Grand Prix,United States,Practice 1,FP1,2022-10-21 14:00:00-05:00
+2022,19,United States Grand Prix,United States,Practice 2,FP2,2022-10-21 17:00:00-05:00
+2022,19,United States Grand Prix,United States,Practice 3,FP3,2022-10-22 14:00:00-05:00
+2022,19,United States Grand Prix,United States,Qualifying,Q,2022-10-22 17:00:00-05:00
+2022,19,United States Grand Prix,United States,Race,R,2022-10-23 14:00:00-05:00
+2022,20,Mexico City Grand Prix,Mexico,Practice 1,FP1,2022-10-28 13:00:00-06:00
+2022,20,Mexico City Grand Prix,Mexico,Practice 2,FP2,2022-10-28 16:00:00-06:00
+2022,20,Mexico City Grand Prix,Mexico,Practice 3,FP3,2022-10-29 12:00:00-06:00
+2022,20,Mexico City Grand Prix,Mexico,Qualifying,Q,2022-10-29 15:00:00-06:00
+2022,20,Mexico City Grand Prix,Mexico,Race,R,2022-10-30 14:00:00-06:00
+2022,21,São Paulo Grand Prix,Brazil,Practice 1,FP1,2022-11-11 12:30:00-03:00
+2022,21,São Paulo Grand Prix,Brazil,Qualifying,Q,2022-11-11 16:00:00-03:00
+2022,21,São Paulo Grand Prix,Brazil,Practice 2,FP2,2022-11-12 12:30:00-03:00
+2022,21,São Paulo Grand Prix,Brazil,Sprint,S,2022-11-12 16:30:00-03:00
+2022,21,São Paulo Grand Prix,Brazil,Race,R,2022-11-13 15:00:00-03:00
+2022,22,Abu Dhabi Grand Prix,Abu Dhabi,Practice 1,FP1,2022-11-18 14:00:00+04:00
+2022,22,Abu Dhabi Grand Prix,Abu Dhabi,Practice 2,FP2,2022-11-18 17:00:00+04:00
+2022,22,Abu Dhabi Grand Prix,Abu Dhabi,Practice 3,FP3,2022-11-19 14:30:00+04:00
+2022,22,Abu Dhabi Grand Prix,Abu Dhabi,Qualifying,Q,2022-11-19 18:00:00+04:00
+2022,22,Abu Dhabi Grand Prix,Abu Dhabi,Race,R,2022-11-20 17:00:00+04:00
+2023,1,Bahrain Grand Prix,Bahrain,Practice 1,FP1,2023-03-03 14:30:00+03:00
+2023,1,Bahrain Grand Prix,Bahrain,Practice 2,FP2,2023-03-03 18:00:00+03:00
+2023,1,Bahrain Grand Prix,Bahrain,Practice 3,FP3,2023-03-04 14:30:00+03:00
+2023,1,Bahrain Grand Prix,Bahrain,Qualifying,Q,2023-03-04 18:00:00+03:00
+2023,1,Bahrain Grand Prix,Bahrain,Race,R,2023-03-05 18:00:00+03:00
+2023,2,Saudi Arabian Grand Prix,Saudi Arabia,Practice 1,FP1,2023-03-17 16:30:00+03:00
+2023,2,Saudi Arabian Grand Prix,Saudi Arabia,Practice 2,FP2,2023-03-17 20:00:00+03:00
+2023,2,Saudi Arabian Grand Prix,Saudi Arabia,Practice 3,FP3,2023-03-18 16:30:00+03:00
+2023,2,Saudi Arabian Grand Prix,Saudi Arabia,Qualifying,Q,2023-03-18 20:00:00+03:00
+2023,2,Saudi Arabian Grand Prix,Saudi Arabia,Race,R,2023-03-19 20:00:00+03:00
+2023,3,Australian Grand Prix,Australia,Practice 1,FP1,2023-03-31 12:30:00+10:00
+2023,3,Australian Grand Prix,Australia,Practice 2,FP2,2023-03-31 16:00:00+10:00
+2023,3,Australian Grand Prix,Australia,Practice 3,FP3,2023-04-01 12:30:00+10:00
+2023,3,Australian Grand Prix,Australia,Qualifying,Q,2023-04-01 16:00:00+10:00
+2023,3,Australian Grand Prix,Australia,Race,R,2023-04-02 15:00:00+10:00
+2023,4,Azerbaijan Grand Prix,Azerbaijan,Practice 1,FP1,2023-04-28 13:30:00+04:00
+2023,4,Azerbaijan Grand Prix,Azerbaijan,Qualifying,Q,2023-04-28 17:00:00+04:00
+2023,4,Azerbaijan Grand Prix,Azerbaijan,Sprint Shootout,SS,2023-04-29 12:30:00+04:00
+2023,4,Azerbaijan Grand Prix,Azerbaijan,Sprint,S,2023-04-29 17:30:00+04:00
+2023,4,Azerbaijan Grand Prix,Azerbaijan,Race,R,2023-04-30 15:00:00+04:00
+2023,5,Miami Grand Prix,United States,Practice 1,FP1,2023-05-05 14:00:00-04:00
+2023,5,Miami Grand Prix,United States,Practice 2,FP2,2023-05-05 17:30:00-04:00
+2023,5,Miami Grand Prix,United States,Practice 3,FP3,2023-05-06 12:30:00-04:00
+2023,5,Miami Grand Prix,United States,Qualifying,Q,2023-05-06 16:00:00-04:00
+2023,5,Miami Grand Prix,United States,Race,R,2023-05-07 15:30:00-04:00
+2023,6,Monaco Grand Prix,Monaco,Practice 1,FP1,2023-05-26 13:30:00+02:00
+2023,6,Monaco Grand Prix,Monaco,Practice 2,FP2,2023-05-26 17:00:00+02:00
+2023,6,Monaco Grand Prix,Monaco,Practice 3,FP3,2023-05-27 12:30:00+02:00
+2023,6,Monaco Grand Prix,Monaco,Qualifying,Q,2023-05-27 16:00:00+02:00
+2023,6,Monaco Grand Prix,Monaco,Race,R,2023-05-28 15:00:00+02:00
+2023,7,Spanish Grand Prix,Spain,Practice 1,FP1,2023-06-02 13:30:00+02:00
+2023,7,Spanish Grand Prix,Spain,Practice 2,FP2,2023-06-02 17:00:00+02:00
+2023,7,Spanish Grand Prix,Spain,Practice 3,FP3,2023-06-03 12:30:00+02:00
+2023,7,Spanish Grand Prix,Spain,Qualifying,Q,2023-06-03 16:00:00+02:00
+2023,7,Spanish Grand Prix,Spain,Race,R,2023-06-04 15:00:00+02:00
+2023,8,Canadian Grand Prix,Canada,Practice 1,FP1,2023-06-16 13:30:00-04:00
+2023,8,Canadian Grand Prix,Canada,Practice 2,FP2,2023-06-16 16:30:00-04:00
+2023,8,Canadian Grand Prix,Canada,Practice 3,FP3,2023-06-17 12:30:00-04:00
+2023,8,Canadian Grand Prix,Canada,Qualifying,Q,2023-06-17 16:00:00-04:00
+2023,8,Canadian Grand Prix,Canada,Race,R,2023-06-18 14:00:00-04:00
+2023,9,Austrian Grand Prix,Austria,Practice 1,FP1,2023-06-30 13:30:00+02:00
+2023,9,Austrian Grand Prix,Austria,Qualifying,Q,2023-06-30 17:00:00+02:00
+2023,9,Austrian Grand Prix,Austria,Sprint Shootout,SS,2023-07-01 12:00:00+02:00
+2023,9,Austrian Grand Prix,Austria,Sprint,S,2023-07-01 16:30:00+02:00
+2023,9,Austrian Grand Prix,Austria,Race,R,2023-07-02 15:00:00+02:00
+2023,10,British Grand Prix,Great Britain,Practice 1,FP1,2023-07-07 12:30:00+01:00
+2023,10,British Grand Prix,Great Britain,Practice 2,FP2,2023-07-07 16:00:00+01:00
+2023,10,British Grand Prix,Great Britain,Practice 3,FP3,2023-07-08 11:30:00+01:00
+2023,10,British Grand Prix,Great Britain,Qualifying,Q,2023-07-08 15:00:00+01:00
+2023,10,British Grand Prix,Great Britain,Race,R,2023-07-09 15:00:00+01:00
+2023,11,Hungarian Grand Prix,Hungary,Practice 1,FP1,2023-07-21 13:30:00+02:00
+2023,11,Hungarian Grand Prix,Hungary,Practice 2,FP2,2023-07-21 17:00:00+02:00
+2023,11,Hungarian Grand Prix,Hungary,Practice 3,FP3,2023-07-22 12:30:00+02:00
+2023,11,Hungarian Grand Prix,Hungary,Qualifying,Q,2023-07-22 16:00:00+02:00
+2023,11,Hungarian Grand Prix,Hungary,Race,R,2023-07-23 15:00:00+02:00
+2023,12,Belgian Grand Prix,Belgium,Practice 1,FP1,2023-07-28 13:30:00+02:00
+2023,12,Belgian Grand Prix,Belgium,Qualifying,Q,2023-07-28 17:00:00+02:00
+2023,12,Belgian Grand Prix,Belgium,Sprint Shootout,SS,2023-07-29 12:00:00+02:00
+2023,12,Belgian Grand Prix,Belgium,Sprint,S,2023-07-29 17:05:00+02:00
+2023,12,Belgian Grand Prix,Belgium,Race,R,2023-07-30 15:00:00+02:00
+2023,13,Dutch Grand Prix,Netherlands,Practice 1,FP1,2023-08-25 12:30:00+02:00
+2023,13,Dutch Grand Prix,Netherlands,Practice 2,FP2,2023-08-25 16:00:00+02:00
+2023,13,Dutch Grand Prix,Netherlands,Practice 3,FP3,2023-08-26 11:30:00+02:00
+2023,13,Dutch Grand Prix,Netherlands,Qualifying,Q,2023-08-26 15:00:00+02:00
+2023,13,Dutch Grand Prix,Netherlands,Race,R,2023-08-27 15:00:00+02:00
+2023,14,Italian Grand Prix,Italy,Practice 1,FP1,2023-09-01 13:30:00+02:00
+2023,14,Italian Grand Prix,Italy,Practice 2,FP2,2023-09-01 17:00:00+02:00
+2023,14,Italian Grand Prix,Italy,Practice 3,FP3,2023-09-02 12:30:00+02:00
+2023,14,Italian Grand Prix,Italy,Qualifying,Q,2023-09-02 16:00:00+02:00
+2023,14,Italian Grand Prix,Italy,Race,R,2023-09-03 15:00:00+02:00
+2023,15,Singapore Grand Prix,Singapore,Practice 1,FP1,2023-09-15 17:30:00+08:00
+2023,15,Singapore Grand Prix,Singapore,Practice 2,FP2,2023-09-15 21:00:00+08:00
+2023,15,Singapore Grand Prix,Singapore,Practice 3,FP3,2023-09-16 17:30:00+08:00
+2023,15,Singapore Grand Prix,Singapore,Qualifying,Q,2023-09-16 21:00:00+08:00
+2023,15,Singapore Grand Prix,Singapore,Race,R,2023-09-17 20:00:00+08:00
+2023,16,Japanese Grand Prix,Japan,Practice 1,FP1,2023-09-22 11:30:00+09:00
+2023,16,Japanese Grand Prix,Japan,Practice 2,FP2,2023-09-22 15:00:00+09:00
+2023,16,Japanese Grand Prix,Japan,Practice 3,FP3,2023-09-23 11:30:00+09:00
+2023,16,Japanese Grand Prix,Japan,Qualifying,Q,2023-09-23 15:00:00+09:00
+2023,16,Japanese Grand Prix,Japan,Race,R,2023-09-24 14:00:00+09:00
+2023,17,Qatar Grand Prix,Qatar,Practice 1,FP1,2023-10-06 16:30:00+03:00
+2023,17,Qatar Grand Prix,Qatar,Qualifying,Q,2023-10-06 20:00:00+03:00
+2023,17,Qatar Grand Prix,Qatar,Sprint Shootout,SS,2023-10-07 16:20:00+03:00
+2023,17,Qatar Grand Prix,Qatar,Sprint,S,2023-10-07 20:30:00+03:00
+2023,17,Qatar Grand Prix,Qatar,Race,R,2023-10-08 20:00:00+03:00
+2023,18,United States Grand Prix,United States,Practice 1,FP1,2023-10-20 12:30:00-05:00
+2023,18,United States Grand Prix,United States,Qualifying,Q,2023-10-20 16:00:00-05:00
+2023,18,United States Grand Prix,United States,Sprint Shootout,SS,2023-10-21 12:30:00-05:00
+2023,18,United States Grand Prix,United States,Sprint,S,2023-10-21 17:00:00-05:00
+2023,18,United States Grand Prix,United States,Race,R,2023-10-22 14:00:00-05:00
+2023,19,Mexico City Grand Prix,Mexico,Practice 1,FP1,2023-10-27 12:30:00-06:00
+2023,19,Mexico City Grand Prix,Mexico,Practice 2,FP2,2023-10-27 16:00:00-06:00
+2023,19,Mexico City Grand Prix,Mexico,Practice 3,FP3,2023-10-28 11:30:00-06:00
+2023,19,Mexico City Grand Prix,Mexico,Qualifying,Q,2023-10-28 15:00:00-06:00
+2023,19,Mexico City Grand Prix,Mexico,Race,R,2023-10-29 14:00:00-06:00
+2023,20,São Paulo Grand Prix,Brazil,Practice 1,FP1,2023-11-03 11:30:00-03:00
+2023,20,São Paulo Grand Prix,Brazil,Qualifying,Q,2023-11-03 15:00:00-03:00
+2023,20,São Paulo Grand Prix,Brazil,Sprint Shootout,SS,2023-11-04 11:00:00-03:00
+2023,20,São Paulo Grand Prix,Brazil,Sprint,S,2023-11-04 15:30:00-03:00
+2023,20,São Paulo Grand Prix,Brazil,Race,R,2023-11-05 14:00:00-03:00
+2023,21,Las Vegas Grand Prix,United States,Practice 1,FP1,2023-11-16 20:30:00-08:00
+2023,21,Las Vegas Grand Prix,United States,Practice 2,FP2,2023-11-17 02:30:00-08:00
+2023,21,Las Vegas Grand Prix,United States,Practice 3,FP3,2023-11-17 20:30:00-08:00
+2023,21,Las Vegas Grand Prix,United States,Qualifying,Q,2023-11-18 00:00:00-08:00
+2023,21,Las Vegas Grand Prix,United States,Race,R,2023-11-18 22:00:00-08:00
+2023,22,Abu Dhabi Grand Prix,Abu Dhabi,Practice 1,FP1,2023-11-24 13:30:00+04:00
+2023,22,Abu Dhabi Grand Prix,Abu Dhabi,Practice 2,FP2,2023-11-24 17:00:00+04:00
+2023,22,Abu Dhabi Grand Prix,Abu Dhabi,Practice 3,FP3,2023-11-25 14:30:00+04:00
+2023,22,Abu Dhabi Grand Prix,Abu Dhabi,Qualifying,Q,2023-11-25 18:00:00+04:00
+2023,22,Abu Dhabi Grand Prix,Abu Dhabi,Race,R,2023-11-26 17:00:00+04:00
+2024,1,Bahrain Grand Prix,Bahrain,Practice 1,FP1,2024-02-29 14:30:00+03:00
+2024,1,Bahrain Grand Prix,Bahrain,Practice 2,FP2,2024-02-29 18:00:00+03:00
+2024,1,Bahrain Grand Prix,Bahrain,Practice 3,FP3,2024-03-01 15:30:00+03:00
+2024,1,Bahrain Grand Prix,Bahrain,Qualifying,Q,2024-03-01 19:00:00+03:00
+2024,1,Bahrain Grand Prix,Bahrain,Race,R,2024-03-02 18:00:00+03:00
+2024,2,Saudi Arabian Grand Prix,Saudi Arabia,Practice 1,FP1,2024-03-07 16:30:00+03:00
+2024,2,Saudi Arabian Grand Prix,Saudi Arabia,Practice 2,FP2,2024-03-07 20:10:00+03:00
+2024,2,Saudi Arabian Grand Prix,Saudi Arabia,Practice 3,FP3,2024-03-08 16:30:00+03:00
+2024,2,Saudi Arabian Grand Prix,Saudi Arabia,Qualifying,Q,2024-03-08 20:00:00+03:00
+2024,2,Saudi Arabian Grand Prix,Saudi Arabia,Race,R,2024-03-09 20:00:00+03:00
+2024,3,Australian Grand Prix,Australia,Practice 1,FP1,2024-03-22 12:30:00+11:00
+2024,3,Australian Grand Prix,Australia,Practice 2,FP2,2024-03-22 16:00:00+11:00
+2024,3,Australian Grand Prix,Australia,Practice 3,FP3,2024-03-23 12:30:00+11:00
+2024,3,Australian Grand Prix,Australia,Qualifying,Q,2024-03-23 16:00:00+11:00
+2024,3,Australian Grand Prix,Australia,Race,R,2024-03-24 15:00:00+11:00
+2024,4,Japanese Grand Prix,Japan,Practice 1,FP1,2024-04-05 11:30:00+09:00
+2024,4,Japanese Grand Prix,Japan,Practice 2,FP2,2024-04-05 15:00:00+09:00
+2024,4,Japanese Grand Prix,Japan,Practice 3,FP3,2024-04-06 11:30:00+09:00
+2024,4,Japanese Grand Prix,Japan,Qualifying,Q,2024-04-06 15:00:00+09:00
+2024,4,Japanese Grand Prix,Japan,Race,R,2024-04-07 14:00:00+09:00
+2024,5,Chinese Grand Prix,China,Practice 1,FP1,2024-04-19 11:30:00+08:00
+2024,5,Chinese Grand Prix,China,Sprint Qualifying,SQ,2024-04-19 15:30:00+08:00
+2024,5,Chinese Grand Prix,China,Sprint,S,2024-04-20 11:00:00+08:00
+2024,5,Chinese Grand Prix,China,Qualifying,Q,2024-04-20 15:00:00+08:00
+2024,5,Chinese Grand Prix,China,Race,R,2024-04-21 15:00:00+08:00
+2024,6,Miami Grand Prix,United States,Practice 1,FP1,2024-05-03 12:30:00-04:00
+2024,6,Miami Grand Prix,United States,Sprint Qualifying,SQ,2024-05-03 16:30:00-04:00
+2024,6,Miami Grand Prix,United States,Sprint,S,2024-05-04 12:00:00-04:00
+2024,6,Miami Grand Prix,United States,Qualifying,Q,2024-05-04 16:00:00-04:00
+2024,6,Miami Grand Prix,United States,Race,R,2024-05-05 16:00:00-04:00
+2024,7,Emilia Romagna Grand Prix,Italy,Practice 1,FP1,2024-05-17 13:30:00+02:00
+2024,7,Emilia Romagna Grand Prix,Italy,Practice 2,FP2,2024-05-17 17:00:00+02:00
+2024,7,Emilia Romagna Grand Prix,Italy,Practice 3,FP3,2024-05-18 12:30:00+02:00
+2024,7,Emilia Romagna Grand Prix,Italy,Qualifying,Q,2024-05-18 16:00:00+02:00
+2024,7,Emilia Romagna Grand Prix,Italy,Race,R,2024-05-19 15:00:00+02:00
+2024,8,Monaco Grand Prix,Monaco,Practice 1,FP1,2024-05-24 13:30:00+02:00
+2024,8,Monaco Grand Prix,Monaco,Practice 2,FP2,2024-05-24 17:00:00+02:00
+2024,8,Monaco Grand Prix,Monaco,Practice 3,FP3,2024-05-25 12:30:00+02:00
+2024,8,Monaco Grand Prix,Monaco,Qualifying,Q,2024-05-25 16:00:00+02:00
+2024,8,Monaco Grand Prix,Monaco,Race,R,2024-05-26 15:00:00+02:00
+2024,9,Canadian Grand Prix,Canada,Practice 1,FP1,2024-06-07 13:30:00-04:00
+2024,9,Canadian Grand Prix,Canada,Practice 2,FP2,2024-06-07 17:00:00-04:00
+2024,9,Canadian Grand Prix,Canada,Practice 3,FP3,2024-06-08 12:30:00-04:00
+2024,9,Canadian Grand Prix,Canada,Qualifying,Q,2024-06-08 16:00:00-04:00
+2024,9,Canadian Grand Prix,Canada,Race,R,2024-06-09 14:00:00-04:00
+2024,10,Spanish Grand Prix,Spain,Practice 1,FP1,2024-06-21 13:30:00+02:00
+2024,10,Spanish Grand Prix,Spain,Practice 2,FP2,2024-06-21 17:00:00+02:00
+2024,10,Spanish Grand Prix,Spain,Practice 3,FP3,2024-06-22 12:30:00+02:00
+2024,10,Spanish Grand Prix,Spain,Qualifying,Q,2024-06-22 16:00:00+02:00
+2024,10,Spanish Grand Prix,Spain,Race,R,2024-06-23 15:00:00+02:00
+2024,11,Austrian Grand Prix,Austria,Practice 1,FP1,2024-06-28 12:30:00+02:00
+2024,11,Austrian Grand Prix,Austria,Sprint Qualifying,SQ,2024-06-28 16:30:00+02:00
+2024,11,Austrian Grand Prix,Austria,Sprint,S,2024-06-29 12:00:00+02:00
+2024,11,Austrian Grand Prix,Austria,Qualifying,Q,2024-06-29 16:00:00+02:00
+2024,11,Austrian Grand Prix,Austria,Race,R,2024-06-30 15:00:00+02:00
+2024,12,British Grand Prix,United Kingdom,Practice 1,FP1,2024-07-05 12:30:00+01:00
+2024,12,British Grand Prix,United Kingdom,Practice 2,FP2,2024-07-05 16:00:00+01:00
+2024,12,British Grand Prix,United Kingdom,Practice 3,FP3,2024-07-06 11:30:00+01:00
+2024,12,British Grand Prix,United Kingdom,Qualifying,Q,2024-07-06 15:00:00+01:00
+2024,12,British Grand Prix,United Kingdom,Race,R,2024-07-07 15:00:00+01:00
+2024,13,Hungarian Grand Prix,Hungary,Practice 1,FP1,2024-07-19 13:30:00+02:00
+2024,13,Hungarian Grand Prix,Hungary,Practice 2,FP2,2024-07-19 17:00:00+02:00
+2024,13,Hungarian Grand Prix,Hungary,Practice 3,FP3,2024-07-20 12:30:00+02:00
+2024,13,Hungarian Grand Prix,Hungary,Qualifying,Q,2024-07-20 16:00:00+02:00
+2024,13,Hungarian Grand Prix,Hungary,Race,R,2024-07-21 15:00:00+02:00
+2024,14,Belgian Grand Prix,Belgium,Practice 1,FP1,2024-07-26 13:30:00+02:00
+2024,14,Belgian Grand Prix,Belgium,Practice 2,FP2,2024-07-26 17:00:00+02:00
+2024,14,Belgian Grand Prix,Belgium,Practice 3,FP3,2024-07-27 12:30:00+02:00
+2024,14,Belgian Grand Prix,Belgium,Qualifying,Q,2024-07-27 16:00:00+02:00
+2024,14,Belgian Grand Prix,Belgium,Race,R,2024-07-28 15:00:00+02:00
+2024,15,Dutch Grand Prix,Netherlands,Practice 1,FP1,2024-08-23 12:30:00+02:00
+2024,15,Dutch Grand Prix,Netherlands,Practice 2,FP2,2024-08-23 16:00:00+02:00
+2024,15,Dutch Grand Prix,Netherlands,Practice 3,FP3,2024-08-24 11:30:00+02:00
+2024,15,Dutch Grand Prix,Netherlands,Qualifying,Q,2024-08-24 15:00:00+02:00
+2024,15,Dutch Grand Prix,Netherlands,Race,R,2024-08-25 15:00:00+02:00
+2024,16,Italian Grand Prix,Italy,Practice 1,FP1,2024-08-30 13:30:00+02:00
+2024,16,Italian Grand Prix,Italy,Practice 2,FP2,2024-08-30 17:00:00+02:00
+2024,16,Italian Grand Prix,Italy,Practice 3,FP3,2024-08-31 12:30:00+02:00
+2024,16,Italian Grand Prix,Italy,Qualifying,Q,2024-08-31 16:00:00+02:00
+2024,16,Italian Grand Prix,Italy,Race,R,2024-09-01 15:00:00+02:00
+2024,17,Azerbaijan Grand Prix,Azerbaijan,Practice 1,FP1,2024-09-13 13:30:00+04:00
+2024,17,Azerbaijan Grand Prix,Azerbaijan,Practice 2,FP2,2024-09-13 17:00:00+04:00
+2024,17,Azerbaijan Grand Prix,Azerbaijan,Practice 3,FP3,2024-09-14 12:30:00+04:00
+2024,17,Azerbaijan Grand Prix,Azerbaijan,Qualifying,Q,2024-09-14 16:00:00+04:00
+2024,17,Azerbaijan Grand Prix,Azerbaijan,Race,R,2024-09-15 15:00:00+04:00
+2024,18,Singapore Grand Prix,Singapore,Practice 1,FP1,2024-09-20 17:30:00+08:00
+2024,18,Singapore Grand Prix,Singapore,Practice 2,FP2,2024-09-20 21:00:00+08:00
+2024,18,Singapore Grand Prix,Singapore,Practice 3,FP3,2024-09-21 17:30:00+08:00
+2024,18,Singapore Grand Prix,Singapore,Qualifying,Q,2024-09-21 21:00:00+08:00
+2024,18,Singapore Grand Prix,Singapore,Race,R,2024-09-22 20:00:00+08:00
+2024,19,United States Grand Prix,United States,Practice 1,FP1,2024-10-18 12:30:00-05:00
+2024,19,United States Grand Prix,United States,Sprint Qualifying,SQ,2024-10-18 16:30:00-05:00
+2024,19,United States Grand Prix,United States,Sprint,S,2024-10-19 13:00:00-05:00
+2024,19,United States Grand Prix,United States,Qualifying,Q,2024-10-19 17:00:00-05:00
+2024,19,United States Grand Prix,United States,Race,R,2024-10-20 14:00:00-05:00
+2024,20,Mexico City Grand Prix,Mexico,Practice 1,FP1,2024-10-25 12:30:00-06:00
+2024,20,Mexico City Grand Prix,Mexico,Practice 2,FP2,2024-10-25 16:00:00-06:00
+2024,20,Mexico City Grand Prix,Mexico,Practice 3,FP3,2024-10-26 11:30:00-06:00
+2024,20,Mexico City Grand Prix,Mexico,Qualifying,Q,2024-10-26 15:00:00-06:00
+2024,20,Mexico City Grand Prix,Mexico,Race,R,2024-10-27 14:00:00-06:00
+2024,21,São Paulo Grand Prix,Brazil,Practice 1,FP1,2024-11-01 11:30:00-03:00
+2024,21,São Paulo Grand Prix,Brazil,Sprint Qualifying,SQ,2024-11-01 15:30:00-03:00
+2024,21,São Paulo Grand Prix,Brazil,Sprint,S,2024-11-02 11:00:00-03:00
+2024,21,São Paulo Grand Prix,Brazil,Qualifying,Q,2024-11-03 07:30:00-03:00
+2024,21,São Paulo Grand Prix,Brazil,Race,R,2024-11-03 12:30:00-03:00
+2024,22,Las Vegas Grand Prix,United States,Practice 1,FP1,2024-11-21 18:30:00-08:00
+2024,22,Las Vegas Grand Prix,United States,Practice 2,FP2,2024-11-21 22:00:00-08:00
+2024,22,Las Vegas Grand Prix,United States,Practice 3,FP3,2024-11-22 18:30:00-08:00
+2024,22,Las Vegas Grand Prix,United States,Qualifying,Q,2024-11-22 22:00:00-08:00
+2024,22,Las Vegas Grand Prix,United States,Race,R,2024-11-23 22:00:00-08:00
+2024,23,Qatar Grand Prix,Qatar,Practice 1,FP1,2024-11-29 16:30:00+03:00
+2024,23,Qatar Grand Prix,Qatar,Sprint Qualifying,SQ,2024-11-29 20:30:00+03:00
+2024,23,Qatar Grand Prix,Qatar,Sprint,S,2024-11-30 17:00:00+03:00
+2024,23,Qatar Grand Prix,Qatar,Qualifying,Q,2024-11-30 21:00:00+03:00
+2024,23,Qatar Grand Prix,Qatar,Race,R,2024-12-01 19:00:00+03:00
+2024,24,Abu Dhabi Grand Prix,United Arab Emirates,Practice 1,FP1,2024-12-06 13:30:00+04:00
+2024,24,Abu Dhabi Grand Prix,United Arab Emirates,Practice 2,FP2,2024-12-06 17:00:00+04:00
+2024,24,Abu Dhabi Grand Prix,United Arab Emirates,Practice 3,FP3,2024-12-07 14:30:00+04:00
+2024,24,Abu Dhabi Grand Prix,United Arab Emirates,Qualifying,Q,2024-12-07 18:00:00+04:00
+2024,24,Abu Dhabi Grand Prix,United Arab Emirates,Race,R,2024-12-08 17:00:00+04:00
+2025,1,Australian Grand Prix,Australia,Practice 1,FP1,2025-03-14 12:30:00+11:00
+2025,1,Australian Grand Prix,Australia,Practice 2,FP2,2025-03-14 16:00:00+11:00
+2025,1,Australian Grand Prix,Australia,Practice 3,FP3,2025-03-15 12:30:00+11:00
+2025,1,Australian Grand Prix,Australia,Qualifying,Q,2025-03-15 16:00:00+11:00
+2025,1,Australian Grand Prix,Australia,Race,R,2025-03-16 15:00:00+11:00
+2025,2,Chinese Grand Prix,China,Practice 1,FP1,2025-03-21 11:30:00+08:00
+2025,2,Chinese Grand Prix,China,Sprint Qualifying,SQ,2025-03-21 15:30:00+08:00
+2025,2,Chinese Grand Prix,China,Sprint,S,2025-03-22 11:00:00+08:00
+2025,2,Chinese Grand Prix,China,Qualifying,Q,2025-03-22 15:00:00+08:00
+2025,2,Chinese Grand Prix,China,Race,R,2025-03-23 15:00:00+08:00
+2025,3,Japanese Grand Prix,Japan,Practice 1,FP1,2025-04-04 11:30:00+09:00
+2025,3,Japanese Grand Prix,Japan,Practice 2,FP2,2025-04-04 15:00:00+09:00
+2025,3,Japanese Grand Prix,Japan,Practice 3,FP3,2025-04-05 11:30:00+09:00
+2025,3,Japanese Grand Prix,Japan,Qualifying,Q,2025-04-05 15:00:00+09:00
+2025,3,Japanese Grand Prix,Japan,Race,R,2025-04-06 14:00:00+09:00
+2025,4,Bahrain Grand Prix,Bahrain,Practice 1,FP1,2025-04-11 14:30:00+03:00
+2025,4,Bahrain Grand Prix,Bahrain,Practice 2,FP2,2025-04-11 18:00:00+03:00
+2025,4,Bahrain Grand Prix,Bahrain,Practice 3,FP3,2025-04-12 15:30:00+03:00
+2025,4,Bahrain Grand Prix,Bahrain,Qualifying,Q,2025-04-12 19:00:00+03:00
+2025,4,Bahrain Grand Prix,Bahrain,Race,R,2025-04-13 18:00:00+03:00
+2025,5,Saudi Arabian Grand Prix,Saudi Arabia,Practice 1,FP1,2025-04-18 16:30:00+03:00
+2025,5,Saudi Arabian Grand Prix,Saudi Arabia,Practice 2,FP2,2025-04-18 20:00:00+03:00
+2025,5,Saudi Arabian Grand Prix,Saudi Arabia,Practice 3,FP3,2025-04-19 16:30:00+03:00
+2025,5,Saudi Arabian Grand Prix,Saudi Arabia,Qualifying,Q,2025-04-19 20:00:00+03:00
+2025,5,Saudi Arabian Grand Prix,Saudi Arabia,Race,R,2025-04-20 20:00:00+03:00
+2025,6,Miami Grand Prix,United States,Practice 1,FP1,2025-05-02 12:30:00-04:00
+2025,6,Miami Grand Prix,United States,Sprint Qualifying,SQ,2025-05-02 16:30:00-04:00
+2025,6,Miami Grand Prix,United States,Sprint,S,2025-05-03 12:00:00-04:00
+2025,6,Miami Grand Prix,United States,Qualifying,Q,2025-05-03 16:00:00-04:00
+2025,6,Miami Grand Prix,United States,Race,R,2025-05-04 16:00:00-04:00
+2025,7,Emilia Romagna Grand Prix,Italy,Practice 1,FP1,2025-05-16 13:30:00+02:00
+2025,7,Emilia Romagna Grand Prix,Italy,Practice 2,FP2,2025-05-16 17:00:00+02:00
+2025,7,Emilia Romagna Grand Prix,Italy,Practice 3,FP3,2025-05-17 12:30:00+02:00
+2025,7,Emilia Romagna Grand Prix,Italy,Qualifying,Q,2025-05-17 16:00:00+02:00
+2025,7,Emilia Romagna Grand Prix,Italy,Race,R,2025-05-18 15:00:00+02:00
+2025,8,Monaco Grand Prix,Monaco,Practice 1,FP1,2025-05-23 13:30:00+02:00
+2025,8,Monaco Grand Prix,Monaco,Practice 2,FP2,2025-05-23 17:00:00+02:00
+2025,8,Monaco Grand Prix,Monaco,Practice 3,FP3,2025-05-24 12:30:00+02:00
+2025,8,Monaco Grand Prix,Monaco,Qualifying,Q,2025-05-24 16:00:00+02:00
+2025,8,Monaco Grand Prix,Monaco,Race,R,2025-05-25 15:00:00+02:00
+2025,9,Spanish Grand Prix,Spain,Practice 1,FP1,2025-05-30 13:30:00+02:00
+2025,9,Spanish Grand Prix,Spain,Practice 2,FP2,2025-05-30 17:00:00+02:00
+2025,9,Spanish Grand Prix,Spain,Practice 3,FP3,2025-05-31 12:30:00+02:00
+2025,9,Spanish Grand Prix,Spain,Qualifying,Q,2025-05-31 16:00:00+02:00
+2025,9,Spanish Grand Prix,Spain,Race,R,2025-06-01 15:00:00+02:00
+2025,10,Canadian Grand Prix,Canada,Practice 1,FP1,2025-06-13 13:30:00-04:00
+2025,10,Canadian Grand Prix,Canada,Practice 2,FP2,2025-06-13 17:00:00-04:00
+2025,10,Canadian Grand Prix,Canada,Practice 3,FP3,2025-06-14 12:30:00-04:00
+2025,10,Canadian Grand Prix,Canada,Qualifying,Q,2025-06-14 16:00:00-04:00
+2025,10,Canadian Grand Prix,Canada,Race,R,2025-06-15 14:00:00-04:00
+2025,11,Austrian Grand Prix,Austria,Practice 1,FP1,2025-06-27 13:30:00+02:00
+2025,11,Austrian Grand Prix,Austria,Practice 2,FP2,2025-06-27 17:00:00+02:00
+2025,11,Austrian Grand Prix,Austria,Practice 3,FP3,2025-06-28 12:30:00+02:00
+2025,11,Austrian Grand Prix,Austria,Qualifying,Q,2025-06-28 16:00:00+02:00
+2025,11,Austrian Grand Prix,Austria,Race,R,2025-06-29 15:00:00+02:00
+2025,12,British Grand Prix,United Kingdom,Practice 1,FP1,2025-07-04 12:30:00+01:00
+2025,12,British Grand Prix,United Kingdom,Practice 2,FP2,2025-07-04 16:00:00+01:00
+2025,12,British Grand Prix,United Kingdom,Practice 3,FP3,2025-07-05 11:30:00+01:00
+2025,12,British Grand Prix,United Kingdom,Qualifying,Q,2025-07-05 15:00:00+01:00
+2025,12,British Grand Prix,United Kingdom,Race,R,2025-07-06 15:00:00+01:00
+2025,13,Belgian Grand Prix,Belgium,Practice 1,FP1,2025-07-25 12:30:00+02:00
+2025,13,Belgian Grand Prix,Belgium,Sprint Qualifying,SQ,2025-07-25 16:30:00+02:00
+2025,13,Belgian Grand Prix,Belgium,Sprint,S,2025-07-26 12:00:00+02:00
+2025,13,Belgian Grand Prix,Belgium,Qualifying,Q,2025-07-26 16:00:00+02:00
+2025,13,Belgian Grand Prix,Belgium,Race,R,2025-07-27 15:00:00+02:00
+2025,14,Hungarian Grand Prix,Hungary,Practice 1,FP1,2025-08-01 13:30:00+02:00
+2025,14,Hungarian Grand Prix,Hungary,Practice 2,FP2,2025-08-01 17:00:00+02:00
+2025,14,Hungarian Grand Prix,Hungary,Practice 3,FP3,2025-08-02 12:30:00+02:00
+2025,14,Hungarian Grand Prix,Hungary,Qualifying,Q,2025-08-02 16:00:00+02:00
+2025,14,Hungarian Grand Prix,Hungary,Race,R,2025-08-03 15:00:00+02:00
+2025,15,Dutch Grand Prix,Netherlands,Practice 1,FP1,2025-08-29 12:30:00+02:00
+2025,15,Dutch Grand Prix,Netherlands,Practice 2,FP2,2025-08-29 16:00:00+02:00
+2025,15,Dutch Grand Prix,Netherlands,Practice 3,FP3,2025-08-30 11:30:00+02:00
+2025,15,Dutch Grand Prix,Netherlands,Qualifying,Q,2025-08-30 15:00:00+02:00
+2025,15,Dutch Grand Prix,Netherlands,Race,R,2025-08-31 15:00:00+02:00
+2025,16,Italian Grand Prix,Italy,Practice 1,FP1,2025-09-05 13:30:00+02:00
+2025,16,Italian Grand Prix,Italy,Practice 2,FP2,2025-09-05 17:00:00+02:00
+2025,16,Italian Grand Prix,Italy,Practice 3,FP3,2025-09-06 12:30:00+02:00
+2025,16,Italian Grand Prix,Italy,Qualifying,Q,2025-09-06 16:00:00+02:00
+2025,16,Italian Grand Prix,Italy,Race,R,2025-09-07 15:00:00+02:00
+2025,17,Azerbaijan Grand Prix,Azerbaijan,Practice 1,FP1,2025-09-19 12:30:00+04:00
+2025,17,Azerbaijan Grand Prix,Azerbaijan,Practice 2,FP2,2025-09-19 16:00:00+04:00
+2025,17,Azerbaijan Grand Prix,Azerbaijan,Practice 3,FP3,2025-09-20 12:30:00+04:00
+2025,17,Azerbaijan Grand Prix,Azerbaijan,Qualifying,Q,2025-09-20 16:00:00+04:00
+2025,17,Azerbaijan Grand Prix,Azerbaijan,Race,R,2025-09-21 15:00:00+04:00
+2025,18,Singapore Grand Prix,Singapore,Practice 1,FP1,2025-10-03 17:30:00+08:00
+2025,18,Singapore Grand Prix,Singapore,Practice 2,FP2,2025-10-03 21:00:00+08:00
+2025,18,Singapore Grand Prix,Singapore,Practice 3,FP3,2025-10-04 17:30:00+08:00
+2025,18,Singapore Grand Prix,Singapore,Qualifying,Q,2025-10-04 21:00:00+08:00
+2025,18,Singapore Grand Prix,Singapore,Race,R,2025-10-05 20:00:00+08:00
+2025,19,United States Grand Prix,United States,Practice 1,FP1,2025-10-17 12:30:00-05:00
+2025,19,United States Grand Prix,United States,Sprint Qualifying,SQ,2025-10-17 16:30:00-05:00
+2025,19,United States Grand Prix,United States,Sprint,S,2025-10-18 12:00:00-05:00
+2025,19,United States Grand Prix,United States,Qualifying,Q,2025-10-18 16:00:00-05:00
+2025,19,United States Grand Prix,United States,Race,R,2025-10-19 14:00:00-05:00
+2025,20,Mexico City Grand Prix,Mexico,Practice 1,FP1,2025-10-24 12:30:00-06:00
+2025,20,Mexico City Grand Prix,Mexico,Practice 2,FP2,2025-10-24 16:00:00-06:00
+2025,20,Mexico City Grand Prix,Mexico,Practice 3,FP3,2025-10-25 11:30:00-06:00
+2025,20,Mexico City Grand Prix,Mexico,Qualifying,Q,2025-10-25 15:00:00-06:00
+2025,20,Mexico City Grand Prix,Mexico,Race,R,2025-10-26 14:00:00-06:00
+2025,21,São Paulo Grand Prix,Brazil,Practice 1,FP1,2025-11-07 11:30:00-03:00
+2025,21,São Paulo Grand Prix,Brazil,Sprint Qualifying,SQ,2025-11-07 15:30:00-03:00
+2025,21,São Paulo Grand Prix,Brazil,Sprint,S,2025-11-08 11:00:00-03:00
+2025,21,São Paulo Grand Prix,Brazil,Qualifying,Q,2025-11-08 15:00:00-03:00
+2025,21,São Paulo Grand Prix,Brazil,Race,R,2025-11-09 14:00:00-03:00
+2025,22,Las Vegas Grand Prix,United States,Practice 1,FP1,2025-11-20 16:30:00-08:00
+2025,22,Las Vegas Grand Prix,United States,Practice 2,FP2,2025-11-20 20:00:00-08:00
+2025,22,Las Vegas Grand Prix,United States,Practice 3,FP3,2025-11-21 16:30:00-08:00
+2025,22,Las Vegas Grand Prix,United States,Qualifying,Q,2025-11-21 20:00:00-08:00
+2025,22,Las Vegas Grand Prix,United States,Race,R,2025-11-22 20:00:00-08:00
+2025,23,Qatar Grand Prix,Qatar,Practice 1,FP1,2025-11-28 16:30:00+03:00
+2025,23,Qatar Grand Prix,Qatar,Sprint Qualifying,SQ,2025-11-28 20:30:00+03:00
+2025,23,Qatar Grand Prix,Qatar,Sprint,S,2025-11-29 17:00:00+03:00
+2025,23,Qatar Grand Prix,Qatar,Qualifying,Q,2025-11-29 21:00:00+03:00
+2025,23,Qatar Grand Prix,Qatar,Race,R,2025-11-30 19:00:00+03:00
+2025,24,Abu Dhabi Grand Prix,United Arab Emirates,Practice 1,FP1,2025-12-05 13:30:00+04:00
+2025,24,Abu Dhabi Grand Prix,United Arab Emirates,Practice 2,FP2,2025-12-05 17:00:00+04:00
+2025,24,Abu Dhabi Grand Prix,United Arab Emirates,Practice 3,FP3,2025-12-06 14:30:00+04:00
+2025,24,Abu Dhabi Grand Prix,United Arab Emirates,Qualifying,Q,2025-12-06 18:00:00+04:00
+2025,24,Abu Dhabi Grand Prix,United Arab Emirates,Race,R,2025-12-07 17:00:00+04:00
+2026,1,Australian Grand Prix,Australia,Practice 1,FP1,2026-03-06 12:30:00+11:00
+2026,1,Australian Grand Prix,Australia,Practice 2,FP2,2026-03-06 16:00:00+11:00
+2026,1,Australian Grand Prix,Australia,Practice 3,FP3,2026-03-07 12:30:00+11:00
+2026,1,Australian Grand Prix,Australia,Qualifying,Q,2026-03-07 16:00:00+11:00
+2026,1,Australian Grand Prix,Australia,Race,R,2026-03-08 15:00:00+11:00
+2026,2,Chinese Grand Prix,China,Practice 1,FP1,2026-03-13 11:30:00+08:00
+2026,2,Chinese Grand Prix,China,Sprint Qualifying,SQ,2026-03-13 15:30:00+08:00
+2026,2,Chinese Grand Prix,China,Sprint,S,2026-03-14 11:00:00+08:00
+2026,2,Chinese Grand Prix,China,Qualifying,Q,2026-03-14 15:00:00+08:00
+2026,2,Chinese Grand Prix,China,Race,R,2026-03-15 15:00:00+08:00
+2026,3,Japanese Grand Prix,Japan,Practice 1,FP1,2026-03-27 11:30:00+09:00
+2026,3,Japanese Grand Prix,Japan,Practice 2,FP2,2026-03-27 15:00:00+09:00
+2026,3,Japanese Grand Prix,Japan,Practice 3,FP3,2026-03-28 11:30:00+09:00
+2026,3,Japanese Grand Prix,Japan,Qualifying,Q,2026-03-28 15:00:00+09:00
+2026,3,Japanese Grand Prix,Japan,Race,R,2026-03-29 14:00:00+09:00
+2026,4,Miami Grand Prix,United States,Practice 1,FP1,2026-05-01 12:00:00-04:00
+2026,4,Miami Grand Prix,United States,Sprint Qualifying,SQ,2026-05-01 16:30:00-04:00
+2026,4,Miami Grand Prix,United States,Sprint,S,2026-05-02 12:00:00-04:00
+2026,4,Miami Grand Prix,United States,Qualifying,Q,2026-05-02 16:00:00-04:00
+2026,4,Miami Grand Prix,United States,Race,R,2026-05-03 13:00:00-04:00
+2026,5,Canadian Grand Prix,Canada,Practice 1,FP1,2026-05-22 12:30:00-04:00
+2026,5,Canadian Grand Prix,Canada,Sprint Qualifying,SQ,2026-05-22 16:30:00-04:00
+2026,5,Canadian Grand Prix,Canada,Sprint,S,2026-05-23 12:00:00-04:00
+2026,5,Canadian Grand Prix,Canada,Qualifying,Q,2026-05-23 16:00:00-04:00
+2026,5,Canadian Grand Prix,Canada,Race,R,2026-05-24 16:00:00-04:00
+2026,6,Monaco Grand Prix,Monaco,Practice 1,FP1,2026-06-05 13:30:00+02:00
+2026,6,Monaco Grand Prix,Monaco,Practice 2,FP2,2026-06-05 17:00:00+02:00
+2026,6,Monaco Grand Prix,Monaco,Practice 3,FP3,2026-06-06 12:30:00+02:00
+2026,6,Monaco Grand Prix,Monaco,Qualifying,Q,2026-06-06 16:00:00+02:00
+2026,6,Monaco Grand Prix,Monaco,Race,R,2026-06-07 15:00:00+02:00
+2026,7,Barcelona Grand Prix,Spain,Practice 1,FP1,2026-06-12 13:30:00+02:00
+2026,7,Barcelona Grand Prix,Spain,Practice 2,FP2,2026-06-12 17:00:00+02:00
+2026,7,Barcelona Grand Prix,Spain,Practice 3,FP3,2026-06-13 12:30:00+02:00
+2026,7,Barcelona Grand Prix,Spain,Qualifying,Q,2026-06-13 16:00:00+02:00
+2026,7,Barcelona Grand Prix,Spain,Race,R,2026-06-14 15:00:00+02:00
+2026,8,Austrian Grand Prix,Austria,Practice 1,FP1,2026-06-26 13:30:00+02:00
+2026,8,Austrian Grand Prix,Austria,Practice 2,FP2,2026-06-26 17:00:00+02:00
+2026,8,Austrian Grand Prix,Austria,Practice 3,FP3,2026-06-27 12:30:00+02:00
+2026,8,Austrian Grand Prix,Austria,Qualifying,Q,2026-06-27 16:00:00+02:00
+2026,8,Austrian Grand Prix,Austria,Race,R,2026-06-28 15:00:00+02:00
+2026,9,British Grand Prix,United Kingdom,Practice 1,FP1,2026-07-03 12:30:00+01:00
+2026,9,British Grand Prix,United Kingdom,Sprint Qualifying,SQ,2026-07-03 16:30:00+01:00
+2026,9,British Grand Prix,United Kingdom,Sprint,S,2026-07-04 12:00:00+01:00
+2026,9,British Grand Prix,United Kingdom,Qualifying,Q,2026-07-04 16:00:00+01:00
+2026,9,British Grand Prix,United Kingdom,Race,R,2026-07-05 15:00:00+01:00
+2026,10,Belgian Grand Prix,Belgium,Practice 1,FP1,2026-07-17 13:30:00+02:00
+2026,10,Belgian Grand Prix,Belgium,Practice 2,FP2,2026-07-17 17:00:00+02:00
+2026,10,Belgian Grand Prix,Belgium,Practice 3,FP3,2026-07-18 12:30:00+02:00
+2026,10,Belgian Grand Prix,Belgium,Qualifying,Q,2026-07-18 16:00:00+02:00
+2026,10,Belgian Grand Prix,Belgium,Race,R,2026-07-19 15:00:00+02:00
+2026,11,Hungarian Grand Prix,Hungary,Practice 1,FP1,2026-07-24 13:30:00+02:00
+2026,11,Hungarian Grand Prix,Hungary,Practice 2,FP2,2026-07-24 17:00:00+02:00
+2026,11,Hungarian Grand Prix,Hungary,Practice 3,FP3,2026-07-25 12:30:00+02:00
+2026,11,Hungarian Grand Prix,Hungary,Qualifying,Q,2026-07-25 16:00:00+02:00
+2026,11,Hungarian Grand Prix,Hungary,Race,R,2026-07-26 15:00:00+02:00
+2026,12,Dutch Grand Prix,Netherlands,Practice 1,FP1,2026-08-21 12:30:00+02:00
+2026,12,Dutch Grand Prix,Netherlands,Sprint Qualifying,SQ,2026-08-21 16:30:00+02:00
+2026,12,Dutch Grand Prix,Netherlands,Sprint,S,2026-08-22 12:00:00+02:00
+2026,12,Dutch Grand Prix,Netherlands,Qualifying,Q,2026-08-22 16:00:00+02:00
+2026,12,Dutch Grand Prix,Netherlands,Race,R,2026-08-23 15:00:00+02:00
+2026,13,Italian Grand Prix,Italy,Practice 1,FP1,2026-09-04 12:30:00+02:00
+2026,13,Italian Grand Prix,Italy,Practice 2,FP2,2026-09-04 16:00:00+02:00
+2026,13,Italian Grand Prix,Italy,Practice 3,FP3,2026-09-05 12:30:00+02:00
+2026,13,Italian Grand Prix,Italy,Qualifying,Q,2026-09-05 16:00:00+02:00
+2026,13,Italian Grand Prix,Italy,Race,R,2026-09-06 15:00:00+02:00
+2026,14,Spanish Grand Prix,Spain,Practice 1,FP1,2026-09-11 13:30:00+02:00
+2026,14,Spanish Grand Prix,Spain,Practice 2,FP2,2026-09-11 17:00:00+02:00
+2026,14,Spanish Grand Prix,Spain,Practice 3,FP3,2026-09-12 12:30:00+02:00
+2026,14,Spanish Grand Prix,Spain,Qualifying,Q,2026-09-12 16:00:00+02:00
+2026,14,Spanish Grand Prix,Spain,Race,R,2026-09-13 15:00:00+02:00
+2026,15,Azerbaijan Grand Prix,Azerbaijan,Practice 1,FP1,2026-09-24 12:30:00+04:00
+2026,15,Azerbaijan Grand Prix,Azerbaijan,Practice 2,FP2,2026-09-24 16:00:00+04:00
+2026,15,Azerbaijan Grand Prix,Azerbaijan,Practice 3,FP3,2026-09-25 12:30:00+04:00
+2026,15,Azerbaijan Grand Prix,Azerbaijan,Qualifying,Q,2026-09-25 16:00:00+04:00
+2026,15,Azerbaijan Grand Prix,Azerbaijan,Race,R,2026-09-26 15:00:00+04:00
+2026,16,Bahrain Grand Prix,Bahrain,Practice 1,FP1,2026-10-02 12:30:00+08:00
+2026,16,Bahrain Grand Prix,Bahrain,Practice 2,FP2,2026-10-02 16:00:00+08:00
+2026,16,Bahrain Grand Prix,Bahrain,Practice 3,FP3,2026-10-03 12:30:00+08:00
+2026,16,Bahrain Grand Prix,Bahrain,Qualifying,Q,2026-10-03 16:00:00+08:00
+2026,16,Bahrain Grand Prix,Bahrain,Race,R,2026-10-04 15:00:00+08:00
+2026,17,Singapore Grand Prix,Singapore,Practice 1,FP1,2026-10-09 16:30:00+08:00
+2026,17,Singapore Grand Prix,Singapore,Sprint Qualifying,SQ,2026-10-09 20:30:00+08:00
+2026,17,Singapore Grand Prix,Singapore,Sprint,S,2026-10-10 17:00:00+08:00
+2026,17,Singapore Grand Prix,Singapore,Qualifying,Q,2026-10-10 21:00:00+08:00
+2026,17,Singapore Grand Prix,Singapore,Race,R,2026-10-11 20:00:00+08:00
+2026,18,United States Grand Prix,United States,Practice 1,FP1,2026-10-23 12:30:00-05:00
+2026,18,United States Grand Prix,United States,Practice 2,FP2,2026-10-23 16:00:00-05:00
+2026,18,United States Grand Prix,United States,Practice 3,FP3,2026-10-24 12:30:00-05:00
+2026,18,United States Grand Prix,United States,Qualifying,Q,2026-10-24 16:00:00-05:00
+2026,18,United States Grand Prix,United States,Race,R,2026-10-25 15:00:00-05:00
+2026,19,Mexico City Grand Prix,Mexico,Practice 1,FP1,2026-10-30 12:30:00-06:00
+2026,19,Mexico City Grand Prix,Mexico,Practice 2,FP2,2026-10-30 16:00:00-06:00
+2026,19,Mexico City Grand Prix,Mexico,Practice 3,FP3,2026-10-31 11:30:00-06:00
+2026,19,Mexico City Grand Prix,Mexico,Qualifying,Q,2026-10-31 15:00:00-06:00
+2026,19,Mexico City Grand Prix,Mexico,Race,R,2026-11-01 14:00:00-06:00
+2026,20,São Paulo Grand Prix,Brazil,Practice 1,FP1,2026-11-06 12:30:00-03:00
+2026,20,São Paulo Grand Prix,Brazil,Practice 2,FP2,2026-11-06 16:00:00-03:00
+2026,20,São Paulo Grand Prix,Brazil,Practice 3,FP3,2026-11-07 11:30:00-03:00
+2026,20,São Paulo Grand Prix,Brazil,Qualifying,Q,2026-11-07 15:00:00-03:00
+2026,20,São Paulo Grand Prix,Brazil,Race,R,2026-11-08 14:00:00-03:00
+2026,21,Las Vegas Grand Prix,United States,Practice 1,FP1,2026-11-19 16:30:00-08:00
+2026,21,Las Vegas Grand Prix,United States,Practice 2,FP2,2026-11-19 20:00:00-08:00
+2026,21,Las Vegas Grand Prix,United States,Practice 3,FP3,2026-11-20 16:30:00-08:00
+2026,21,Las Vegas Grand Prix,United States,Qualifying,Q,2026-11-20 20:00:00-08:00
+2026,21,Las Vegas Grand Prix,United States,Race,R,2026-11-21 20:00:00-08:00
+2026,22,Qatar Grand Prix,Qatar,Practice 1,FP1,2026-11-27 16:30:00+03:00
+2026,22,Qatar Grand Prix,Qatar,Practice 2,FP2,2026-11-27 20:00:00+03:00
+2026,22,Qatar Grand Prix,Qatar,Practice 3,FP3,2026-11-28 17:30:00+03:00
+2026,22,Qatar Grand Prix,Qatar,Qualifying,Q,2026-11-28 21:00:00+03:00
+2026,22,Qatar Grand Prix,Qatar,Race,R,2026-11-29 19:00:00+03:00
+2026,23,Abu Dhabi Grand Prix,United Arab Emirates,Practice 1,FP1,2026-12-04 13:30:00+04:00
+2026,23,Abu Dhabi Grand Prix,United Arab Emirates,Practice 2,FP2,2026-12-04 17:00:00+04:00
+2026,23,Abu Dhabi Grand Prix,United Arab Emirates,Practice 3,FP3,2026-12-05 14:30:00+04:00
+2026,23,Abu Dhabi Grand Prix,United Arab Emirates,Qualifying,Q,2026-12-05 18:00:00+04:00
+2026,23,Abu Dhabi Grand Prix,United Arab Emirates,Race,R,2026-12-06 17:00:00+04:00
