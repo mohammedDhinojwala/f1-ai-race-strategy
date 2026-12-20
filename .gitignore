@@ -12,7 +12,11 @@ __pycache__/
 !.env.example
 
 
+# Raw FastF1 datasets
+data/raw/fastf1/sessions/
 
+# Generated collection reports
+data/raw/fastf1/collection_status.csv
 --------------------------------------------------------------------
 
 # # GitHub Push Failure & Repository Cleanup
